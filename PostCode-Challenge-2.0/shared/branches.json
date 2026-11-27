@@ -1,0 +1,62 @@
+[
+  {
+    "id": "DEMO-MSK-01",
+    "index": "101000",
+    "city": "Москва",
+    "address": "ул. Мясницкая, 26",
+    "area": 184,
+    "hours": "08:00–20:00",
+    "format": "Городское",
+    "assigned": true
+  },
+  {
+    "id": "DEMO-MSK-02",
+    "index": "125009",
+    "city": "Москва",
+    "address": "ул. Тверская, 7",
+    "area": 146,
+    "hours": "09:00–20:00",
+    "format": "Городское",
+    "assigned": true
+  },
+  {
+    "id": "DEMO-MSK-03",
+    "index": "119019",
+    "city": "Москва",
+    "address": "ул. Арбат, 24",
+    "area": 127,
+    "hours": "09:00–19:00",
+    "format": "Городское",
+    "assigned": false
+  },
+  {
+    "id": "DEMO-MSK-04",
+    "index": "115184",
+    "city": "Москва",
+    "address": "Пятницкая ул., 37",
+    "area": 196,
+    "hours": "08:00–20:00",
+    "format": "Городское",
+    "assigned": false
+  },
+  {
+    "id": "DEMO-MSK-05",
+    "index": "121069",
+    "city": "Москва",
+    "address": "Поварская ул., 10",
+    "area": 105,
+    "hours": "09:00–19:00",
+    "format": "Городское",
+    "assigned": false
+  },
+  {
+    "id": "DEMO-MSK-06",
+    "index": "129090",
+    "city": "Москва",
+    "address": "проспект Мира, 15",
+    "area": 169,
+    "hours": "08:00–20:00",
+    "format": "Городское",
+    "assigned": false
+  }
+]

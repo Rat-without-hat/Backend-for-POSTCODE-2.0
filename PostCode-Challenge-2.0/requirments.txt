@@ -1,0 +1,16 @@
+# Требования для запуска «ЭнергоДозора»
+Node.js: 20.19.0 и новее в ветке 20, либо 22.12.0 и новее
+npm: входит в стандартную поставку Node.js
+Браузер: актуальный Chrome, Edge, Firefox или Яндекс Браузер
+Доступ к интернету при установке: npm Registry и CDN SheetJS
+
+# Зависимости приложения
+frontend/package.json — прямые зависимости и команды проекта
+frontend/package-lock.json — зафиксированные версии для npm ci
+Установка из корня репозитория: npm --prefix frontend ci
+
+# Серверный режим
+Python 3.12 и pip для FastAPI, доступ к PyPI при установке
+backend/requirements.txt — зависимости сервера
+backend/requirements-dev.txt — зависимости для проверок API
+Инструкция запуска: backend/README.md
