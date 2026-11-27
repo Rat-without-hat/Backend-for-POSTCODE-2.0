@@ -73,8 +73,11 @@ function parsePeriod(value: Cell) {
 
 export function validateReceipt(input: Partial<Record<Field, Cell>>, branches: Branch[], source: Receipt['source']) {
   const errors: Partial<Record<Field, string>> = {};
-  const branch = branches.find(branch => [branch.id.toLowerCase(), branch.index].includes(normalized(input.branch)));
-  if (!branch) errors.branch = 'Укажите существующее отделение.';
+  const branchIdentifier = normalized(input.branch);
+  const matchingBranches = branches.filter(branch => branch.id.toLowerCase() === branchIdentifier || branch.index === branchIdentifier);
+  const [branch] = matchingBranches;
+  if (matchingBranches.length > 1) errors.branch = 'У этого индекса несколько отделений. Укажите идентификатор отделения.';
+  else if (!branch) errors.branch = 'Укажите существующее отделение.';
 
   const period = parsePeriod(input.period ?? input.start);
   if (!period) errors.period = 'Укажите месяц в формате ГГГГ-ММ.';

@@ -2,9 +2,11 @@
   {
     "id": "DEMO-MSK-01",
     "index": "101000",
+    "region": "Москва",
     "city": "Москва",
     "address": "ул. Мясницкая, 26",
     "area": 184,
+    "floors": 1,
     "hours": "08:00–20:00",
     "format": "Городское",
     "assigned": true
@@ -12,9 +14,11 @@
   {
     "id": "DEMO-MSK-02",
     "index": "125009",
+    "region": "Москва",
     "city": "Москва",
     "address": "ул. Тверская, 7",
     "area": 146,
+    "floors": 1,
     "hours": "09:00–20:00",
     "format": "Городское",
     "assigned": true
@@ -22,9 +26,11 @@
   {
     "id": "DEMO-MSK-03",
     "index": "119019",
+    "region": "Москва",
     "city": "Москва",
     "address": "ул. Арбат, 24",
     "area": 127,
+    "floors": 1,
     "hours": "09:00–19:00",
     "format": "Городское",
     "assigned": false
@@ -32,9 +38,11 @@
   {
     "id": "DEMO-MSK-04",
     "index": "115184",
+    "region": "Москва",
     "city": "Москва",
     "address": "Пятницкая ул., 37",
     "area": 196,
+    "floors": 1,
     "hours": "08:00–20:00",
     "format": "Городское",
     "assigned": false
@@ -42,9 +50,11 @@
   {
     "id": "DEMO-MSK-05",
     "index": "121069",
+    "region": "Москва",
     "city": "Москва",
     "address": "Поварская ул., 10",
     "area": 105,
+    "floors": 1,
     "hours": "09:00–19:00",
     "format": "Городское",
     "assigned": false
@@ -52,9 +62,11 @@
   {
     "id": "DEMO-MSK-06",
     "index": "129090",
+    "region": "Москва",
     "city": "Москва",
     "address": "проспект Мира, 15",
     "area": 169,
+    "floors": 1,
     "hours": "08:00–20:00",
     "format": "Городское",
     "assigned": false

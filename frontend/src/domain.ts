@@ -6,7 +6,18 @@ export const resources = {
 } as const;
 
 export type Resource = keyof typeof resources;
-export type Branch = { id: string; index: string; city: string; address: string; area: number; hours: string; format: string; assigned: boolean };
+export type Branch = {
+  id: string;
+  index: string;
+  region: string;
+  city: string;
+  address: string;
+  area: number;
+  floors: number;
+  hours: string;
+  format: string;
+  assigned: boolean;
+};
 export type Receipt = {
   branchId: string;
   period: string;

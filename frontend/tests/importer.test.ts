@@ -32,6 +32,19 @@ test('reports JSON duplicates, unknown fields and invalid values by record posit
   assert.match(preview.issues[2].message, /Неизвестное поле/);
 });
 
+test('requires an internal branch ID when several branches share a postal index', () => {
+  const existing = branches[0];
+  const added = { ...existing, id: '8aa99a70-dcc3-4eb3-b73a-fa69a432a580', address: 'ул. Почтовая, 1' };
+  const catalog = [...branches, added];
+  const values = { period: '2026-11', resource: 'water', quantity: 12 };
+  const source = { kind: 'manual' } as const;
+
+  const ambiguous = validateReceipt({ ...values, branch: added.index }, catalog, source);
+  assert.equal(ambiguous.receipt, undefined);
+  assert.match(ambiguous.errors.branch ?? '', /Укажите идентификатор отделения/);
+  assert.equal(validateReceipt({ ...values, branch: added.id }, catalog, source).receipt?.branchId, added.id);
+});
+
 for (const bookType of ['xlsx', 'xls'] as const) {
   test('reads native date, zero and multiple sheets from ' + bookType.toUpperCase(), async () => {
     const workbook = utils.book_new();

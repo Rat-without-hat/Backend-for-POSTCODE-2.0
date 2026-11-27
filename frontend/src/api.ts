@@ -44,10 +44,11 @@ function readSnapshot(body: unknown): ReceiptSnapshot {
 function isBranch(value: unknown): value is Branch {
   return isRecord(value) && typeof value.id === 'string' && value.id.length > 0
     && typeof value.index === 'string' && /^[0-9]{6}$/.test(value.index)
-    && typeof value.city === 'string' && typeof value.address === 'string'
+    && typeof value.region === 'string' && typeof value.city === 'string' && typeof value.address === 'string'
     && typeof value.hours === 'string' && typeof value.format === 'string'
     && typeof value.assigned === 'boolean' && typeof value.area === 'number'
-    && Number.isInteger(value.area) && value.area > 0;
+    && Number.isInteger(value.area) && value.area > 0
+    && typeof value.floors === 'number' && Number.isInteger(value.floors) && value.floors > 0;
 }
 
 export async function fetchBranches(signal: AbortSignal): Promise<Branch[]> {
