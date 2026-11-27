@@ -1,10 +1,18 @@
-from typing import Annotated, Literal
+from typing import Literal
 
-from fastapi import Depends, FastAPI, HTTPException, Request
+from fastapi import FastAPI, HTTPException, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 
-from .models import ApiError, Branch, ErrorDetail, ReceiptBatch, ReceiptSnapshot, ValidationIssue
+from .branch_router import router as branch_router
+from .dependencies import Repository
+from .models import (
+    ApiError,
+    ErrorDetail,
+    ReceiptBatch,
+    ReceiptSnapshot,
+    ValidationIssue,
+)
 from .repository import (
     InMemoryWorkspaceRepository,
     RevisionConflict,
@@ -14,16 +22,10 @@ from .repository import (
 )
 
 
-def get_repository(request: Request) -> WorkspaceRepository:
-    return request.app.state.repository
-
-
-Repository = Annotated[WorkspaceRepository, Depends(get_repository)]
-
-
 def create_app(repository: WorkspaceRepository | None = None) -> FastAPI:
     app = FastAPI(title="ЭнергоДозор API", version="0.1.0")
     app.state.repository = repository if repository is not None else InMemoryWorkspaceRepository(load_demo_branches())
+    app.include_router(branch_router)
 
     @app.exception_handler(RequestValidationError)
     async def validation_error(_request: Request, exc: RequestValidationError) -> JSONResponse:
@@ -33,7 +35,7 @@ def create_app(repository: WorkspaceRepository | None = None) -> FastAPI:
         )
         error = ApiError(detail=ErrorDetail(
             code="invalid_payload",
-            message="Проверьте поля квитанций и попробуйте снова.",
+            message="Проверьте данные запроса и попробуйте снова.",
             issues=issues,
         ))
         return JSONResponse(status_code=422, content=error.model_dump(mode="json"))
@@ -41,10 +43,6 @@ def create_app(repository: WorkspaceRepository | None = None) -> FastAPI:
     @app.get("/api/health", tags=["service"])
     def health() -> dict[str, Literal["ok"]]:
         return {"status": "ok"}
-
-    @app.get("/api/branches", tags=["branches"])
-    def branches(repo: Repository) -> tuple[Branch, ...]:
-        return repo.list_branches()
 
     @app.get("/api/receipts", response_model_exclude_none=True, tags=["receipts"])
     def receipts(repo: Repository) -> ReceiptSnapshot:

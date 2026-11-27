@@ -12,12 +12,24 @@ class RevisionConflict(Exception):
     """The workspace has changed since the caller read the snapshot."""
 
 
-class UnknownBranch(Exception):
+class UnknownBranch(Exception): #???
     """The batch refers to an unknown branch."""
+
+
+class DuplicateBranch(Exception):
+    """A branch already exists at this location."""
+
+
+class BranchIdConflict(Exception):
+    """The generated internal identifier is already in use."""
 
 
 class WorkspaceRepository(Protocol):
     def list_branches(self) -> tuple[Branch, ...]: ...
+
+    def create_branch(self, branch: Branch) -> Branch:
+        """Insert atomically, raising DuplicateBranch or BranchIdConflict."""
+        ...
 
     def receipt_snapshot(self) -> ReceiptSnapshot:
         """Read the revision and rows from the same consistent state."""
@@ -30,14 +42,27 @@ class WorkspaceRepository(Protocol):
 
 class InMemoryWorkspaceRepository:
     def __init__(self, branches: tuple[Branch, ...]) -> None:
-        self._branches = branches
-        self._branch_ids = frozenset(branch.id for branch in branches)
+        self._branches = {branch.id: branch for branch in branches}
         self._lock = Lock()
         self._receipts: dict[ReceiptKey, Receipt] = {}
         self._revision = uuid4()
 
     def list_branches(self) -> tuple[Branch, ...]:
-        return self._branches
+        with self._lock:
+            return tuple(self._branches.values())
+
+    def create_branch(self, branch: Branch) -> Branch:
+        with self._lock:
+            location = branch.location_key
+            if any(
+                existing.location_key == location
+                for existing in self._branches.values()
+            ):
+                raise DuplicateBranch
+            if branch.id in self._branches:
+                raise BranchIdConflict
+            self._branches[branch.id] = branch
+            return branch
 
     def _snapshot(self) -> ReceiptSnapshot:
         return ReceiptSnapshot(revision=self._revision, receipts=tuple(self._receipts.values()))
@@ -50,7 +75,9 @@ class InMemoryWorkspaceRepository:
         with self._lock:
             if expected_revision != self._revision:
                 raise RevisionConflict
-            if any(receipt.branchId not in self._branch_ids for receipt in receipts):
+            if any(
+                receipt.branchId not in self._branches for receipt in receipts
+            ):
                 raise UnknownBranch
             changed = {
                 receipt.key: receipt for receipt in receipts
