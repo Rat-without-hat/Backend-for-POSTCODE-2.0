@@ -1,11 +1,11 @@
 import { useEffect, useId, useRef, type ReactNode } from 'react';
-import { AlertCircle, Check, Clock3, Droplet, Flame, Minus, Thermometer, X, Zap } from 'lucide-react';
+import { AlertCircle, Check, Clock3, Droplet, Flame, Minus, Mountain, Thermometer, X, Zap } from 'lucide-react';
 import { statusLabels, type Status } from './domain';
 
-export const resourceIcons = { electricity: Zap, water: Droplet, heat: Thermometer, gas: Flame };
+export const resourceIcons = { electricity: Zap, water: Droplet, heat: Thermometer, gas: Flame, coal: Mountain };
 
 export function StatusPill({ status }: { status: Status }) {
-  const Icon = status === 'normal' ? Check : status === 'missing' ? Minus : status === 'unassessed' ? Clock3 : AlertCircle;
+  const Icon = status === 'normal' ? Check : status === 'missing' || status === 'unflagged' ? Minus : status === 'unassessed' ? Clock3 : AlertCircle;
   return <span className={'status status--' + status}><Icon size={13} aria-hidden="true" />{statusLabels[status]}</span>;
 }
 

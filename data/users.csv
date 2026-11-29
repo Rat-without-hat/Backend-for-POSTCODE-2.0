@@ -1,0 +1,6 @@
+﻿user_id,full_name,email,role,region_id,ops_index
+USR-01,Смирнова Елена Викторовна,smirnova.ev@russianpost-demo.ru,Сотрудник ОПС,62,390010
+USR-02,Ковалёв Андрей Сергеевич,kovalev.as@russianpost-demo.ru,Руководитель ОПС,62,390010
+USR-03,Громов Дмитрий Николаевич,gromov.dn@russianpost-demo.ru,Служба эксплуатации,54,
+USR-04,Сафина Айгуль Маратовна,safina.am@russianpost-demo.ru,Региональный менеджер,16,
+USR-05,Волков Максим Игоревич,admin@russianpost-demo.ru,Администратор системы,,

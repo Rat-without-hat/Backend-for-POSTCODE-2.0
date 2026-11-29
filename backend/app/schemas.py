@@ -1,13 +1,7 @@
 from typing import Annotated, Literal, Self
 from uuid import UUID
 
-from pydantic import (
-    BaseModel,
-    ConfigDict,
-    Field,
-    StringConstraints,
-    model_validator,
-)
+from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 MAX_BATCH_SIZE = 2_000
 MAX_VALUE = 10**12
@@ -17,39 +11,22 @@ ReceiptKey = tuple[str, str, Resource]
 Quantity = Annotated[float, Field(strict=True, ge=0, le=MAX_VALUE, allow_inf_nan=False)]
 # A tariff per litre is multiplied by 1,000 when the importer normalizes to m³.
 Tariff = Annotated[float, Field(strict=True, ge=0, le=MAX_VALUE * 1_000, allow_inf_nan=False)]
-BranchText = Annotated[
-    str, StringConstraints(strip_whitespace=True, min_length=1)
-]
-PositiveInteger = Annotated[int, Field(strict=True, gt=0)]
 
 
 class Model(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
 
 
-class BranchCreate(Model):
-    """Required fields supplied by the caller to create a branch."""
-
-    index: Annotated[str, Field(pattern=r"^[0-9]{6}$")]
-    region: BranchText
-    city: BranchText
-    address: BranchText
-    area: PositiveInteger
-    floors: PositiveInteger
-    hours: BranchText
-    format: BranchText
-
-
-class Branch(BranchCreate):
-    """Stored branch with its internal identifier and assignment flag."""
-
+class Branch(Model):
     id: str
+    index: Annotated[str, Field(pattern=r"^[0-9]{6}$")]
+    city: str
+    address: str
+    area: Annotated[float, Field(strict=True, gt=0, allow_inf_nan=False)]
+    hours: str
+    format: str
     assigned: bool
-
-    @property
-    def location_key(self) -> tuple[str, str, str, str]:
-        """Return the fields that jointly identify a branch location."""
-        return self.index, self.region, self.city, self.address
+    region: str | None = None
 
 
 class ManualSource(Model):
@@ -100,6 +77,36 @@ class ReceiptBatch(Model):
 class ReceiptSnapshot(Model):
     revision: UUID
     receipts: tuple[Receipt, ...]
+
+
+class DatasetSource(Model):
+    kind: Literal["dataset"] = "dataset"
+
+
+class HistoricalReceipt(Model):
+    branchId: str
+    period: str
+    resource: Resource | Literal["coal"]
+    quantity: Quantity
+    amount: Quantity
+    source: DatasetSource = DatasetSource()
+    flagged: bool
+
+
+class DatasetRecommendation(Model):
+    id: str
+    branchId: str
+    category: str
+    reason: str
+    action: str
+    annualSaving: Quantity
+    implementationCost: Quantity
+    paybackMonths: Quantity
+
+
+class DatasetHistory(Model):
+    receipts: tuple[HistoricalReceipt, ...] = ()
+    recommendations: tuple[DatasetRecommendation, ...] = ()
 
 
 class ValidationIssue(Model):

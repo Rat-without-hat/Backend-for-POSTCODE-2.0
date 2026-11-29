@@ -2,15 +2,15 @@ import { useRef, useState, type FormEvent } from 'react';
 import { ArrowRight, CheckCircle2, Download, FileSpreadsheet, PencilLine, UploadCloud } from 'lucide-react';
 import { Dialog } from './components';
 import { ReceiptApiError } from './api';
-import { monthLabel, number, recordKey, resources, rubles, type Branch, type Receipt, type Resource } from './domain';
-import { jsonTemplate, loadSheets, previewReceipts, validateReceipt, type ImportDocument, type Preview } from './importer';
+import { displayResources, monthLabel, number, recordKey, resources, rubles, type Branch, type DisplayReading, type Receipt, type Resource } from './domain';
+import { createJsonTemplate, loadSheets, previewReceipts, validateReceipt, type ImportDocument, type Preview } from './importer';
 
 type EntryMode = 'file' | 'manual';
 type Props = {
   branches: Branch[];
   branch: Branch;
   period: string;
-  records: Receipt[];
+  records: DisplayReading[];
   initialMode: EntryMode;
   initialResource: Resource;
   onClose: () => void;
@@ -21,8 +21,8 @@ type Props = {
 };
 const resolveError = (error: unknown) => error instanceof Error ? error.message : 'Не удалось прочитать таблицу.';
 
-function downloadTemplate() {
-  const url = URL.createObjectURL(new Blob([jsonTemplate], { type: 'application/json;charset=utf-8' }));
+function downloadTemplate(branchId: string, period: string) {
+  const url = URL.createObjectURL(new Blob([createJsonTemplate(branchId, period)], { type: 'application/json;charset=utf-8' }));
   const link = document.createElement('a');
   link.href = url;
   link.download = 'postcode-шаблон.json';
@@ -30,9 +30,9 @@ function downloadTemplate() {
   window.setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-function receiptValues(row: Receipt) {
+function receiptValues(row: DisplayReading) {
   return [
-    number(row.quantity) + ' ' + resources[row.resource].unit,
+    number(row.quantity) + ' ' + displayResources[row.resource].unit,
     row.tariff === undefined ? '' : 'тариф ' + rubles(row.tariff),
     row.amount === undefined ? '' : 'сумма ' + rubles(row.amount),
   ].filter(Boolean).join(' · ');
@@ -177,7 +177,7 @@ export function EntryDialog({
         <strong>{loading ? 'Читаем файл…' : fileName || 'Выбрать или перетащить файл'}</strong>
         <span>JSON или Excel (.xlsx, .xls) · до 5 МБ</span>
       </button>
-      <button type="button" className="link-button template-link" onClick={downloadTemplate}><Download size={16} /> Скачать шаблон JSON</button>
+      <button type="button" className="link-button template-link" onClick={() => downloadTemplate(branch.id, period)}><Download size={16} /> Скачать шаблон JSON</button>
       {sheets.length > 1 && <label className="form-field">Лист Excel<select disabled={saving} value={sheetIndex} onChange={event => {
         const next = Number(event.target.value);
         setSheetIndex(next);
@@ -207,7 +207,7 @@ export function EntryDialog({
         {replacements.length > 0 && <details className="message message--info">
           <summary>Текущие записи на замену ({replacements.length})</summary>
           <ul>{replacements.map(row => <li key={recordKey(row)}>
-            {branches.find(branch => branch.id === row.branchId)?.index ?? row.branchId} · {monthLabel(row.period)} · {resources[row.resource].name} · {receiptValues(row)}
+            {branches.find(branch => branch.id === row.branchId)?.index ?? row.branchId} · {monthLabel(row.period)} · {displayResources[row.resource].name} · {receiptValues(row)}
           </li>)}</ul>
         </details>}
       </section>}

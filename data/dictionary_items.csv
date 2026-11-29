@@ -1,0 +1,8 @@
+﻿item_id,dict_id,item_code,item_value,sort_order
+DI-01,DICT-01,BRICK,Кирпич,1
+DI-02,DICT-01,PANEL,Панель ЖБИ,2
+DI-03,DICT-01,WOOD,Брус/Бревно,3
+DI-04,DICT-02,CENTRAL,Центральное,1
+DI-05,DICT-02,GAS_AGV,АГВ (газ),2
+DI-06,DICT-02,EL_BOILER,Электрокотёл,3
+DI-07,DICT-02,STOVE,Печь (уголь/дрова),4

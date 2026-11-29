@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
-import { fetchBranches, fetchReceipts, ReceiptApiError, saveReceipts } from './api';
+import { fetchBranches, fetchHistory, fetchReceipts, ReceiptApiError, saveReceipts } from './api';
 import { branches as demoBranches } from './demo';
-import { overlayReceipts, type Branch, type Receipt } from './domain';
+import { overlayReceipts, type Branch, type Receipt, type WorkspaceHistory } from './domain';
 import { loadSavedReceipts, persistReceipts, receiptStorageKey } from './storage';
 
 export const apiMode = import.meta.env.VITE_POSTCODE_MODE === 'api';
@@ -9,6 +9,7 @@ export const apiMode = import.meta.env.VITE_POSTCODE_MODE === 'api';
 type WorkspaceState = {
   branches: Branch[];
   receipts: Receipt[];
+  history: WorkspaceHistory;
   revision: string | null;
   loading: boolean;
   error: string | null;
@@ -16,16 +17,17 @@ type WorkspaceState = {
 
 const storageError = 'Локальное хранилище недоступно или содержит повреждённые данные. Учебный обзор доступен.';
 const apiError = 'Не удалось загрузить рабочее пространство. Проверьте подключение к FastAPI и повторите попытку.';
+const emptyHistory: WorkspaceHistory = { receipts: [], recommendations: [] };
 
 function readBrowserState(): WorkspaceState {
-  const state = { branches: demoBranches, receipts: [], revision: null, loading: false, error: null };
+  const state = { branches: demoBranches, receipts: [], history: emptyHistory, revision: null, loading: false, error: null };
   try { return { ...state, receipts: loadSavedReceipts() }; }
   catch { return { ...state, error: storageError }; }
 }
 
 export function useWorkspace() {
   const [state, setState] = useState<WorkspaceState>(() => apiMode
-    ? { branches: demoBranches, receipts: [], revision: null, loading: true, error: null }
+    ? { branches: demoBranches, receipts: [], history: emptyHistory, revision: null, loading: true, error: null }
     : readBrowserState());
   const [attempt, setAttempt] = useState(0);
 
@@ -40,8 +42,8 @@ export function useWorkspace() {
 
     const controller = new AbortController();
     const { signal } = controller;
-    void Promise.all([fetchBranches(signal), fetchReceipts(signal)]).then(([branches, snapshot]) => {
-      if (!signal.aborted) setState({ ...snapshot, branches, loading: false, error: null });
+    void Promise.all([fetchBranches(signal), fetchReceipts(signal), fetchHistory(signal)]).then(([branches, snapshot, history]) => {
+      if (!signal.aborted) setState({ ...snapshot, branches, history, loading: false, error: null });
     }, () => {
       if (!signal.aborted) setState(current => ({
         ...current, revision: null, loading: false, error: apiError,

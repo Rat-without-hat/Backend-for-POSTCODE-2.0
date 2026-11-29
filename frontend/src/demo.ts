@@ -1,5 +1,5 @@
 import demoBranches from '../../shared/branches.json';
-import { monthOffset, recordKey, type Branch, type Evaluation, type Receipt, type Resource } from './domain';
+import { monthOffset, recordKey, type Branch, type DisplayReading, type Evaluation, type Receipt, type Resource } from './domain';
 
 export const demoPeriod = '2026-10';
 export const branches: Branch[] = demoBranches;
@@ -50,7 +50,7 @@ for (const [branchIndex, branch] of branches.slice(1).entries()) {
   });
 }
 
-export function evaluationFor(receipt: Receipt | undefined) {
+export function evaluationFor(receipt: DisplayReading | undefined) {
   return receipt?.source.kind === 'demo' ? assessments.get(recordKey(receipt)) : undefined;
 }
 

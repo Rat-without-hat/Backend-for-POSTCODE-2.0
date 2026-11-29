@@ -22,7 +22,7 @@ const unitAliases: Record<Resource, string[]> = {
 };
 type Field = 'branch' | 'period' | 'start' | 'end' | 'resource' | 'quantity' | 'unit' | 'tariff' | 'amount';
 const headings: Record<Field, readonly string[]> = {
-  branch: ['branch_id', 'branch', 'index', 'индекс', 'индекс отделения', 'отделение', 'опс'],
+  branch: ['branchid', 'branch_id', 'branch', 'index', 'индекс', 'индекс отделения', 'отделение', 'опс'],
   period: ['period', 'month', 'месяц', 'период', 'расчетный период'],
   start: ['period_start', 'начало периода'],
   end: ['period_end', 'конец периода'],
@@ -73,10 +73,11 @@ function parsePeriod(value: Cell) {
 
 export function validateReceipt(input: Partial<Record<Field, Cell>>, branches: Branch[], source: Receipt['source']) {
   const errors: Partial<Record<Field, string>> = {};
-  const branchIdentifier = normalized(input.branch);
-  const matchingBranches = branches.filter(branch => branch.id.toLowerCase() === branchIdentifier || branch.index === branchIdentifier);
-  const [branch] = matchingBranches;
-  if (matchingBranches.length > 1) errors.branch = 'У этого индекса несколько отделений. Укажите идентификатор отделения.';
+  const branchKey = normalized(input.branch);
+  const selectedBranch = source.kind === 'manual' ? branches.find(branch => branch.id === input.branch) : undefined;
+  const [branch, otherMatch] = selectedBranch ? [selectedBranch]
+    : branches.filter(branch => branch.id.toLowerCase() === branchKey || branch.index === branchKey);
+  if (otherMatch) errors.branch = 'По этому значению найдено несколько отделений. Укажите уникальный ID отделения.';
   else if (!branch) errors.branch = 'Укажите существующее отделение.';
 
   const period = parsePeriod(input.period ?? input.start);
@@ -242,7 +243,9 @@ export async function loadSheets(file: File): Promise<ImportDocument[]> {
   });
 }
 
-export const jsonTemplate = JSON.stringify([
-  { branchId: '101000', period: '2026-11', resource: 'electricity', quantity: 4300, unit: 'кВт·ч', tariff: 7.24 },
-  { branchId: '101000', period: '2026-11', resource: 'water', quantity: 21, unit: 'м³', tariff: 60.48 },
-], null, 2) + '\n';
+export function createJsonTemplate(branchId: string, period: string) {
+  return JSON.stringify([
+    { branchId, period, resource: 'electricity', quantity: 4300, unit: resources.electricity.unit, tariff: 7.24 },
+    { branchId, period, resource: 'water', quantity: 21, unit: resources.water.unit, tariff: 60.48 },
+  ], null, 2) + '\n';
+}

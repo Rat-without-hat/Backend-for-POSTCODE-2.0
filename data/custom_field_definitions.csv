@@ -1,0 +1,5 @@
+﻿field_id,target_table,field_key,field_label,data_type,is_required,options_json
+CFD-01,ops_passports,building_year,Год постройки здания,number,False,[]
+CFD-02,ops_passports,roof_insulation,Состояние утепления кровли,select,False,"[""Хорошее"", ""Удовлетворительно"", ""Требует ремонта""]"
+CFD-03,ops_passports,cadastral_number,Кадастровый номер,string,False,[]
+CFD-04,equipment,night_mode_enabled,Активирован ночной режим,boolean,False,[]

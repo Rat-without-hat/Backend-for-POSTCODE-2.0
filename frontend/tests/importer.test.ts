@@ -4,17 +4,20 @@ import { utils, write } from 'xlsx';
 import { branches, demoReceipts, evaluationFor } from '../src/demo';
 import { parseSavedReceipts } from '../src/storage';
 import { amountFor, overlayReceipts, paymentDifference, recordKey } from '../src/domain';
-import { jsonTemplate, loadSheets, previewReceipts, validateReceipt } from '../src/importer';
+import { createJsonTemplate, loadSheets, previewReceipts, validateReceipt } from '../src/importer';
 
-test('imports the JSON template with UTF-8 BOM and source record positions', async () => {
-  const file = new File(['\uFEFF', jsonTemplate], 'template.json');
+test('imports the selected branch and period from a JSON template with UTF-8 BOM', async () => {
+  const branch = branches[1];
+  const period = '2026-02';
+  const file = new File(['\uFEFF', createJsonTemplate(branch.id, period)], 'template.json');
   const [sheet] = await loadSheets(file);
   const preview = previewReceipts(sheet, file.name, branches);
   assert.deepEqual(preview.issues, []);
   assert.equal(preview.receipts.length, 2);
   assert.equal(preview.receipts[1].tariff, 60.48);
   assert.equal(preview.receipts[1].source.row, 2);
-  assert.equal(preview.receipts[1].branchId, 'DEMO-MSK-01');
+  assert.equal(preview.receipts[1].branchId, branch.id);
+  assert.equal(preview.receipts[1].period, period);
 });
 
 test('reports JSON duplicates, unknown fields and invalid values by record position', () => {
@@ -32,17 +35,35 @@ test('reports JSON duplicates, unknown fields and invalid values by record posit
   assert.match(preview.issues[2].message, /Неизвестное поле/);
 });
 
-test('requires an internal branch ID when several branches share a postal index', () => {
-  const existing = branches[0];
-  const added = { ...existing, id: '8aa99a70-dcc3-4eb3-b73a-fa69a432a580', address: 'ул. Почтовая, 1' };
-  const catalog = [...branches, added];
-  const values = { period: '2026-11', resource: 'water', quantity: 12 };
-  const source = { kind: 'manual' } as const;
+test('rejects shared postal indexes in imports and accepts an explicit branch ID', () => {
+  const [first, second] = branches;
+  const catalog = [first, { ...second, index: first.index }];
+  const water = { branchId: first.index, period: '2026-11', resource: 'water', quantity: 0 };
+  const json = previewReceipts({ format: 'json', records: [
+    water, { ...water, branchId: second.id.toLowerCase() },
+  ] }, 'sample.json', catalog);
+  assert.deepEqual(json.receipts.map(row => row.branchId), [second.id]);
+  assert.equal(json.issues[0]?.line, 1);
+  assert.match(json.issues[0].message, /несколько отделений.*ID/);
 
-  const ambiguous = validateReceipt({ ...values, branch: added.index }, catalog, source);
-  assert.equal(ambiguous.receipt, undefined);
-  assert.match(ambiguous.errors.branch ?? '', /Укажите идентификатор отделения/);
-  assert.equal(validateReceipt({ ...values, branch: added.id }, catalog, source).receipt?.branchId, added.id);
+  const excel = previewReceipts({ format: 'excel', name: 'Учёт', rows: [
+    { line: 1, cells: ['branch_id', 'period', 'resource', 'quantity'] },
+    { line: 2, cells: [first.index, water.period, water.resource, water.quantity] },
+  ] }, 'sample.xlsx', catalog);
+  assert.deepEqual(excel.receipts, []);
+  assert.equal(excel.issues[0]?.line, 2);
+  assert.match(excel.issues[0].message, /несколько отделений.*ID/);
+});
+
+test('keeps the exact branch selected in the manual form when its ID matches another postal index', () => {
+  const [first, second] = branches;
+  const selected = { ...second, id: first.index };
+  const result = validateReceipt(
+    { branch: selected.id, period: '2026-11', resource: 'water', quantity: 0 },
+    [first, selected], { kind: 'manual' },
+  );
+  assert.deepEqual(result.errors, {});
+  assert.equal(result.receipt?.branchId, selected.id);
 });
 
 for (const bookType of ['xlsx', 'xls'] as const) {
@@ -90,6 +111,22 @@ test('reports Excel errors in optional receipt amounts instead of discarding the
   const preview = previewReceipts(parsed, file.name, branches);
   assert.equal(preview.receipts.length, 0);
   assert.deepEqual(preview.issues, [{ line: 2, message: 'Ошибка Excel в столбцах: tariff.' }]);
+});
+
+test('accepts the branchId heading in the analysts’ Excel export', async () => {
+  const workbook = utils.book_new();
+  const branch = { ...branches[0], id: '350020', index: '350020' };
+  const sheet = utils.aoa_to_sheet([
+    ['branchId', 'period', 'resource', 'quantity', 'unit', 'tariff', 'amount'],
+    [branch.id, '2026-11', 'electricity', 2048.02, 'кВт·ч', 7.614808, 15595.28],
+  ]);
+  utils.book_append_sheet(workbook, sheet, 'Import');
+  const file = new File([write(workbook, { type: 'array', bookType: 'xlsx' })], 'import_2026_11.xlsx');
+  const [parsed] = await loadSheets(file);
+  const preview = previewReceipts(parsed, file.name, [branch]);
+  assert.deepEqual(preview.issues, []);
+  assert.equal(preview.receipts[0]?.branchId, branch.id);
+  assert.equal(preview.receipts[0]?.amount, 15595.28);
 });
 
 test('rejects malformed local records', () => {

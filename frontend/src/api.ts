@@ -1,4 +1,4 @@
-import type { Branch, Receipt } from './domain';
+import { displayResources, validPeriod, type Branch, type HistoricalReading, type Receipt, type Recommendation, type WorkspaceHistory } from './domain';
 import { validateSavedReceipts } from './storage';
 
 type ReceiptSnapshot = {
@@ -44,17 +44,45 @@ function readSnapshot(body: unknown): ReceiptSnapshot {
 function isBranch(value: unknown): value is Branch {
   return isRecord(value) && typeof value.id === 'string' && value.id.length > 0
     && typeof value.index === 'string' && /^[0-9]{6}$/.test(value.index)
-    && typeof value.region === 'string' && typeof value.city === 'string' && typeof value.address === 'string'
+    && typeof value.city === 'string' && typeof value.address === 'string'
     && typeof value.hours === 'string' && typeof value.format === 'string'
     && typeof value.assigned === 'boolean' && typeof value.area === 'number'
-    && Number.isInteger(value.area) && value.area > 0
-    && typeof value.floors === 'number' && Number.isInteger(value.floors) && value.floors > 0;
+    && Number.isFinite(value.area) && value.area > 0
+    && (value.region == null || typeof value.region === 'string');
+}
+
+function isNonnegativeNumber(value: unknown): value is number {
+  return typeof value === 'number' && Number.isFinite(value) && value >= 0;
+}
+
+function isHistoricalReading(value: unknown): value is HistoricalReading {
+  return isRecord(value) && typeof value.branchId === 'string' && value.branchId.length > 0
+    && typeof value.period === 'string' && validPeriod(value.period)
+    && typeof value.resource === 'string' && Object.hasOwn(displayResources, value.resource)
+    && isNonnegativeNumber(value.quantity) && isNonnegativeNumber(value.amount)
+    && isRecord(value.source) && value.source.kind === 'dataset' && typeof value.flagged === 'boolean';
+}
+
+function isRecommendation(value: unknown): value is Recommendation {
+  return isRecord(value) && typeof value.id === 'string' && typeof value.branchId === 'string'
+    && typeof value.category === 'string' && typeof value.reason === 'string' && typeof value.action === 'string'
+    && isNonnegativeNumber(value.annualSaving) && isNonnegativeNumber(value.implementationCost)
+    && isNonnegativeNumber(value.paybackMonths);
 }
 
 export async function fetchBranches(signal: AbortSignal): Promise<Branch[]> {
   const body = await request('branches', { signal });
   if (!Array.isArray(body) || !body.every(isBranch)) throw new Error('Сервер вернул некорректный список отделений.');
   return body;
+}
+
+export async function fetchHistory(signal: AbortSignal): Promise<WorkspaceHistory> {
+  const body = await request('history', { signal });
+  if (!isRecord(body) || !Array.isArray(body.receipts) || !body.receipts.every(isHistoricalReading)
+    || !Array.isArray(body.recommendations) || !body.recommendations.every(isRecommendation)) {
+    throw new Error('Сервер вернул некорректную архивную историю.');
+  }
+  return { receipts: body.receipts, recommendations: body.recommendations };
 }
 
 export async function fetchReceipts(signal?: AbortSignal): Promise<ReceiptSnapshot> {

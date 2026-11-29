@@ -1,0 +1,9506 @@
+[
+  {
+    "branchId": "350020",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 2050.83,
+    "unit": "кВт·ч",
+    "tariff": 6.880668,
+    "amount": 14111.08
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-01",
+    "resource": "gas",
+    "quantity": 424.1,
+    "unit": "м³",
+    "tariff": 7.309998,
+    "amount": 3100.17
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 3.81,
+    "unit": "м³",
+    "tariff": 47.569554,
+    "amount": 181.24
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 2073.55,
+    "unit": "кВт·ч",
+    "tariff": 6.893989,
+    "amount": 14295.03
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-02",
+    "resource": "gas",
+    "quantity": 325.2,
+    "unit": "м³",
+    "tariff": 7.309994,
+    "amount": 2377.21
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 4.08,
+    "unit": "м³",
+    "tariff": 47.571078,
+    "amount": 194.09
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 2113.39,
+    "unit": "кВт·ч",
+    "tariff": 6.896564,
+    "amount": 14575.13
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-03",
+    "resource": "gas",
+    "quantity": 129.0,
+    "unit": "м³",
+    "tariff": 7.31,
+    "amount": 942.99
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 4.08,
+    "unit": "м³",
+    "tariff": 47.571078,
+    "amount": 194.09
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 2098.62,
+    "unit": "кВт·ч",
+    "tariff": 6.859808,
+    "amount": 14396.13
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-04",
+    "resource": "gas",
+    "quantity": 45.9,
+    "unit": "м³",
+    "tariff": 7.310022,
+    "amount": 335.53
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 4.68,
+    "unit": "м³",
+    "tariff": 47.570513,
+    "amount": 222.63
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 2059.29,
+    "unit": "кВт·ч",
+    "tariff": 6.882668,
+    "amount": 14173.41
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-05",
+    "resource": "gas",
+    "quantity": 23.1,
+    "unit": "м³",
+    "tariff": 7.309957,
+    "amount": 168.86
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 3.85,
+    "unit": "м³",
+    "tariff": 47.568831,
+    "amount": 183.14
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 2072.43,
+    "unit": "кВт·ч",
+    "tariff": 6.898009,
+    "amount": 14295.64
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-06",
+    "resource": "gas",
+    "quantity": 18.2,
+    "unit": "м³",
+    "tariff": 7.30989,
+    "amount": 133.04
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 4.03,
+    "unit": "м³",
+    "tariff": 47.57072,
+    "amount": 191.71
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 2066.92,
+    "unit": "кВт·ч",
+    "tariff": 7.47221,
+    "amount": 15444.46
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-07",
+    "resource": "gas",
+    "quantity": 18.6,
+    "unit": "м³",
+    "tariff": 8.0,
+    "amount": 148.8
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 4.06,
+    "unit": "м³",
+    "tariff": 52.091133,
+    "amount": 211.49
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 2052.95,
+    "unit": "кВт·ч",
+    "tariff": 7.497659,
+    "amount": 15392.32
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-08",
+    "resource": "gas",
+    "quantity": 18.8,
+    "unit": "м³",
+    "tariff": 8.0,
+    "amount": 150.4
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 4.61,
+    "unit": "м³",
+    "tariff": 52.088937,
+    "amount": 240.13
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 2066.5,
+    "unit": "кВт·ч",
+    "tariff": 7.610627,
+    "amount": 15727.36
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-09",
+    "resource": "gas",
+    "quantity": 17.9,
+    "unit": "м³",
+    "tariff": 8.0,
+    "amount": 143.2
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 4.4,
+    "unit": "м³",
+    "tariff": 52.090909,
+    "amount": 229.2
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 2002.08,
+    "unit": "кВт·ч",
+    "tariff": 7.55302,
+    "amount": 15121.75
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-10",
+    "resource": "gas",
+    "quantity": 17.9,
+    "unit": "м³",
+    "tariff": 8.0,
+    "amount": 143.2
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 4.62,
+    "unit": "м³",
+    "tariff": 52.090909,
+    "amount": 240.66
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 2048.02,
+    "unit": "кВт·ч",
+    "tariff": 7.614808,
+    "amount": 15595.28
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-11",
+    "resource": "gas",
+    "quantity": 133.3,
+    "unit": "м³",
+    "tariff": 8.0,
+    "amount": 1066.4
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 3.99,
+    "unit": "м³",
+    "tariff": 52.090226,
+    "amount": 207.84
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 2081.38,
+    "unit": "кВт·ч",
+    "tariff": 7.540382,
+    "amount": 15694.4
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-12",
+    "resource": "gas",
+    "quantity": 491.6,
+    "unit": "м³",
+    "tariff": 8.0,
+    "amount": 3932.8
+  },
+  {
+    "branchId": "350020",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 3.9,
+    "unit": "м³",
+    "tariff": 52.089744,
+    "amount": 203.15
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 5032.94,
+    "unit": "кВт·ч",
+    "tariff": 6.895987,
+    "amount": 34707.09
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 2.88,
+    "unit": "м³",
+    "tariff": 47.569444,
+    "amount": 137.0
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 4304.42,
+    "unit": "кВт·ч",
+    "tariff": 6.927008,
+    "amount": 29816.75
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 2.72,
+    "unit": "м³",
+    "tariff": 47.569853,
+    "amount": 129.39
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 2529.69,
+    "unit": "кВт·ч",
+    "tariff": 6.970692,
+    "amount": 17633.69
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 2.76,
+    "unit": "м³",
+    "tariff": 47.568841,
+    "amount": 131.29
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 1867.77,
+    "unit": "кВт·ч",
+    "tariff": 6.867152,
+    "amount": 12826.26
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 2.95,
+    "unit": "м³",
+    "tariff": 47.569492,
+    "amount": 140.33
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 1715.2,
+    "unit": "кВт·ч",
+    "tariff": 6.938713,
+    "amount": 11901.28
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 3.01,
+    "unit": "м³",
+    "tariff": 47.571429,
+    "amount": 143.19
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 1615.82,
+    "unit": "кВт·ч",
+    "tariff": 6.83651,
+    "amount": 11046.57
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 3.13,
+    "unit": "м³",
+    "tariff": 47.56869,
+    "amount": 148.89
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 1674.11,
+    "unit": "кВт·ч",
+    "tariff": 7.597273,
+    "amount": 12718.67
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 2.94,
+    "unit": "м³",
+    "tariff": 52.088435,
+    "amount": 153.14
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 1639.26,
+    "unit": "кВт·ч",
+    "tariff": 7.635323,
+    "amount": 12516.28
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 3.2,
+    "unit": "м³",
+    "tariff": 52.090625,
+    "amount": 166.69
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 1636.95,
+    "unit": "кВт·ч",
+    "tariff": 7.579419,
+    "amount": 12407.13
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 2.67,
+    "unit": "м³",
+    "tariff": 52.089888,
+    "amount": 139.08
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 1656.16,
+    "unit": "кВт·ч",
+    "tariff": 7.493153,
+    "amount": 12409.86
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 2.71,
+    "unit": "м³",
+    "tariff": 52.088561,
+    "amount": 141.16
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 2615.28,
+    "unit": "кВт·ч",
+    "tariff": 7.530046,
+    "amount": 19693.18
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 2.83,
+    "unit": "м³",
+    "tariff": 52.088339,
+    "amount": 147.41
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 5619.1,
+    "unit": "кВт·ч",
+    "tariff": 7.624289,
+    "amount": 42841.64
+  },
+  {
+    "branchId": "350022",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 2.73,
+    "unit": "м³",
+    "tariff": 52.091575,
+    "amount": 142.21
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 1618.48,
+    "unit": "кВт·ч",
+    "tariff": 7.589998,
+    "amount": 12284.26
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-01",
+    "resource": "heat",
+    "quantity": 3.853,
+    "unit": "Гкал",
+    "tariff": 2787.858811,
+    "amount": 10741.62
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 2.04,
+    "unit": "м³",
+    "tariff": 47.568627,
+    "amount": 97.04
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 1612.24,
+    "unit": "кВт·ч",
+    "tariff": 7.589999,
+    "amount": 12236.9
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-02",
+    "resource": "heat",
+    "quantity": 2.796,
+    "unit": "Гкал",
+    "tariff": 2787.86123,
+    "amount": 7794.86
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 2.35,
+    "unit": "м³",
+    "tariff": 47.570213,
+    "amount": 111.79
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 1483.6,
+    "unit": "кВт·ч",
+    "tariff": 7.589997,
+    "amount": 11260.52
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-03",
+    "resource": "heat",
+    "quantity": 0.978,
+    "unit": "Гкал",
+    "tariff": 2787.862986,
+    "amount": 2726.53
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 2.14,
+    "unit": "м³",
+    "tariff": 47.570093,
+    "amount": 101.8
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 1619.18,
+    "unit": "кВт·ч",
+    "tariff": 7.590002,
+    "amount": 12289.58
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-04",
+    "resource": "heat",
+    "quantity": 0.274,
+    "unit": "Гкал",
+    "tariff": 2787.846715,
+    "amount": 763.87
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 1.91,
+    "unit": "м³",
+    "tariff": 47.570681,
+    "amount": 90.86
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 1555.56,
+    "unit": "кВт·ч",
+    "tariff": 7.59,
+    "amount": 11806.7
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-05",
+    "resource": "heat",
+    "quantity": 0.038,
+    "unit": "Гкал",
+    "tariff": 2787.894737,
+    "amount": 105.94
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 2.22,
+    "unit": "м³",
+    "tariff": 47.572072,
+    "amount": 105.61
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 1491.89,
+    "unit": "кВт·ч",
+    "tariff": 7.590003,
+    "amount": 11323.45
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-06",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 2.31,
+    "unit": "м³",
+    "tariff": 47.571429,
+    "amount": 109.89
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 1564.38,
+    "unit": "кВт·ч",
+    "tariff": 8.310001,
+    "amount": 13000.0
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-07",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 2.26,
+    "unit": "м³",
+    "tariff": 52.088496,
+    "amount": 117.72
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 1580.65,
+    "unit": "кВт·ч",
+    "tariff": 8.309999,
+    "amount": 13135.2
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-08",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 2.05,
+    "unit": "м³",
+    "tariff": 52.087805,
+    "amount": 106.78
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 1561.26,
+    "unit": "кВт·ч",
+    "tariff": 8.31,
+    "amount": 12974.07
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-09",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 1.9,
+    "unit": "м³",
+    "tariff": 52.089474,
+    "amount": 98.97
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 1552.45,
+    "unit": "кВт·ч",
+    "tariff": 8.31,
+    "amount": 12900.86
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-10",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 2.1,
+    "unit": "м³",
+    "tariff": 52.090476,
+    "amount": 109.39
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 1491.48,
+    "unit": "кВт·ч",
+    "tariff": 8.310001,
+    "amount": 12394.2
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-11",
+    "resource": "heat",
+    "quantity": 0.996,
+    "unit": "Гкал",
+    "tariff": 3052.710843,
+    "amount": 3040.5
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 2.01,
+    "unit": "м³",
+    "tariff": 52.089552,
+    "amount": 104.7
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 1525.13,
+    "unit": "кВт·ч",
+    "tariff": 8.31,
+    "amount": 12673.83
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-12",
+    "resource": "heat",
+    "quantity": 4.056,
+    "unit": "Гкал",
+    "tariff": 3052.709566,
+    "amount": 12381.79
+  },
+  {
+    "branchId": "350040",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 2.33,
+    "unit": "м³",
+    "tariff": 52.090129,
+    "amount": 121.37
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 2441.02,
+    "unit": "кВт·ч",
+    "tariff": 6.030422,
+    "amount": 14720.38
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 0.39,
+    "unit": "м³",
+    "tariff": 47.564103,
+    "amount": 18.55
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 1919.49,
+    "unit": "кВт·ч",
+    "tariff": 6.091665,
+    "amount": 11692.89
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 0.48,
+    "unit": "м³",
+    "tariff": 47.5625,
+    "amount": 22.83
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 1285.66,
+    "unit": "кВт·ч",
+    "tariff": 6.09529,
+    "amount": 7836.47
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 0.46,
+    "unit": "м³",
+    "tariff": 47.565217,
+    "amount": 21.88
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 904.89,
+    "unit": "кВт·ч",
+    "tariff": 6.039253,
+    "amount": 5464.86
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 0.45,
+    "unit": "м³",
+    "tariff": 47.577778,
+    "amount": 21.41
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 803.05,
+    "unit": "кВт·ч",
+    "tariff": 6.071067,
+    "amount": 4875.37
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 0.39,
+    "unit": "м³",
+    "tariff": 47.564103,
+    "amount": 18.55
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 761.74,
+    "unit": "кВт·ч",
+    "tariff": 6.134075,
+    "amount": 4672.57
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 0.4,
+    "unit": "м³",
+    "tariff": 47.575,
+    "amount": 19.03
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 790.19,
+    "unit": "кВт·ч",
+    "tariff": 6.652387,
+    "amount": 5256.65
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 0.41,
+    "unit": "м³",
+    "tariff": 52.097561,
+    "amount": 21.36
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 810.12,
+    "unit": "кВт·ч",
+    "tariff": 6.645954,
+    "amount": 5384.02
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 0.38,
+    "unit": "м³",
+    "tariff": 52.078947,
+    "amount": 19.79
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 809.28,
+    "unit": "кВт·ч",
+    "tariff": 6.661563,
+    "amount": 5391.07
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 0.41,
+    "unit": "м³",
+    "tariff": 52.097561,
+    "amount": 21.36
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 787.77,
+    "unit": "кВт·ч",
+    "tariff": 6.681671,
+    "amount": 5263.62
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 0.38,
+    "unit": "м³",
+    "tariff": 52.078947,
+    "amount": 19.79
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 1224.35,
+    "unit": "кВт·ч",
+    "tariff": 6.725977,
+    "amount": 8234.95
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 0.42,
+    "unit": "м³",
+    "tariff": 52.095238,
+    "amount": 21.88
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 2610.22,
+    "unit": "кВт·ч",
+    "tariff": 6.727218,
+    "amount": 17559.52
+  },
+  {
+    "branchId": "353408",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 0.42,
+    "unit": "м³",
+    "tariff": 52.095238,
+    "amount": 21.88
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 1584.55,
+    "unit": "кВт·ч",
+    "tariff": 6.150781,
+    "amount": 9746.22
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 1.4,
+    "unit": "м³",
+    "tariff": 47.571429,
+    "amount": 66.6
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 1328.07,
+    "unit": "кВт·ч",
+    "tariff": 6.063897,
+    "amount": 8053.28
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 1.17,
+    "unit": "м³",
+    "tariff": 47.57265,
+    "amount": 55.66
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 828.15,
+    "unit": "кВт·ч",
+    "tariff": 6.076568,
+    "amount": 5032.31
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 1.25,
+    "unit": "м³",
+    "tariff": 47.568,
+    "amount": 59.46
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 604.69,
+    "unit": "кВт·ч",
+    "tariff": 6.096165,
+    "amount": 3686.29
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 1.25,
+    "unit": "м³",
+    "tariff": 47.568,
+    "amount": 59.46
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 535.51,
+    "unit": "кВт·ч",
+    "tariff": 6.066665,
+    "amount": 3248.76
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 1.23,
+    "unit": "м³",
+    "tariff": 47.569106,
+    "amount": 58.51
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 529.2,
+    "unit": "кВт·ч",
+    "tariff": 6.085147,
+    "amount": 3220.26
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 1.35,
+    "unit": "м³",
+    "tariff": 47.57037,
+    "amount": 64.22
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 530.39,
+    "unit": "кВт·ч",
+    "tariff": 6.730104,
+    "amount": 3569.58
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 1.14,
+    "unit": "м³",
+    "tariff": 52.087719,
+    "amount": 59.38
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 521.94,
+    "unit": "кВт·ч",
+    "tariff": 6.660842,
+    "amount": 3476.56
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 1.4,
+    "unit": "м³",
+    "tariff": 52.092857,
+    "amount": 72.93
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 531.6,
+    "unit": "кВт·ч",
+    "tariff": 6.600621,
+    "amount": 3508.89
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 1.26,
+    "unit": "м³",
+    "tariff": 52.087302,
+    "amount": 65.63
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 526.36,
+    "unit": "кВт·ч",
+    "tariff": 6.755984,
+    "amount": 3556.08
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 1.14,
+    "unit": "м³",
+    "tariff": 52.087719,
+    "amount": 59.38
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 851.1,
+    "unit": "кВт·ч",
+    "tariff": 6.713559,
+    "amount": 5713.91
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 1.41,
+    "unit": "м³",
+    "tariff": 52.092199,
+    "amount": 73.45
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 1728.68,
+    "unit": "кВт·ч",
+    "tariff": 6.702785,
+    "amount": 11586.97
+  },
+  {
+    "branchId": "353417",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 1.38,
+    "unit": "м³",
+    "tariff": 52.086957,
+    "amount": 71.88
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 431.11,
+    "unit": "кВт·ч",
+    "tariff": 7.589989,
+    "amount": 3272.12
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-01",
+    "resource": "gas",
+    "quantity": 133.5,
+    "unit": "м³",
+    "tariff": 7.309963,
+    "amount": 975.88
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 0.47,
+    "unit": "м³",
+    "tariff": 47.574468,
+    "amount": 22.36
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 405.46,
+    "unit": "кВт·ч",
+    "tariff": 7.589997,
+    "amount": 3077.44
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-02",
+    "resource": "gas",
+    "quantity": 105.9,
+    "unit": "м³",
+    "tariff": 7.310009,
+    "amount": 774.13
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 0.42,
+    "unit": "м³",
+    "tariff": 47.571429,
+    "amount": 19.98
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 402.65,
+    "unit": "кВт·ч",
+    "tariff": 7.589991,
+    "amount": 3056.11
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-03",
+    "resource": "gas",
+    "quantity": 52.5,
+    "unit": "м³",
+    "tariff": 7.310095,
+    "amount": 383.78
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 0.43,
+    "unit": "м³",
+    "tariff": 47.581395,
+    "amount": 20.46
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 432.22,
+    "unit": "кВт·ч",
+    "tariff": 7.59,
+    "amount": 3280.55
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-04",
+    "resource": "gas",
+    "quantity": 26.1,
+    "unit": "м³",
+    "tariff": 7.309962,
+    "amount": 190.79
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 0.41,
+    "unit": "м³",
+    "tariff": 47.560976,
+    "amount": 19.5
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 435.66,
+    "unit": "кВт·ч",
+    "tariff": 7.590001,
+    "amount": 3306.66
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-05",
+    "resource": "gas",
+    "quantity": 20.2,
+    "unit": "м³",
+    "tariff": 7.309901,
+    "amount": 147.66
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 0.46,
+    "unit": "м³",
+    "tariff": 47.565217,
+    "amount": 21.88
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 414.01,
+    "unit": "кВт·ч",
+    "tariff": 7.59001,
+    "amount": 3142.34
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-06",
+    "resource": "gas",
+    "quantity": 18.5,
+    "unit": "м³",
+    "tariff": 7.30973,
+    "amount": 135.23
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 0.42,
+    "unit": "м³",
+    "tariff": 71.357143,
+    "amount": 29.97
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 432.86,
+    "unit": "кВт·ч",
+    "tariff": 8.310008,
+    "amount": 3597.07
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-07",
+    "resource": "gas",
+    "quantity": 18.3,
+    "unit": "м³",
+    "tariff": 8.0,
+    "amount": 146.4
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 0.48,
+    "unit": "м³",
+    "tariff": 78.125,
+    "amount": 37.5
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 410.95,
+    "unit": "кВт·ч",
+    "tariff": 8.309989,
+    "amount": 3414.99
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-08",
+    "resource": "gas",
+    "quantity": 17.4,
+    "unit": "м³",
+    "tariff": 8.0,
+    "amount": 139.2
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 0.47,
+    "unit": "м³",
+    "tariff": 78.12766,
+    "amount": 36.72
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 399.82,
+    "unit": "кВт·ч",
+    "tariff": 8.309989,
+    "amount": 3322.5
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-09",
+    "resource": "gas",
+    "quantity": 18.8,
+    "unit": "м³",
+    "tariff": 8.0,
+    "amount": 150.4
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 0.48,
+    "unit": "м³",
+    "tariff": 78.125,
+    "amount": 37.5
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 430.26,
+    "unit": "кВт·ч",
+    "tariff": 8.309999,
+    "amount": 3575.46
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-10",
+    "resource": "gas",
+    "quantity": 17.3,
+    "unit": "м³",
+    "tariff": 8.0,
+    "amount": 138.4
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 0.4,
+    "unit": "м³",
+    "tariff": 78.125,
+    "amount": 31.25
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 434.95,
+    "unit": "кВт·ч",
+    "tariff": 8.30999,
+    "amount": 3614.43
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-11",
+    "resource": "gas",
+    "quantity": 53.4,
+    "unit": "м³",
+    "tariff": 8.0,
+    "amount": 427.2
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 0.42,
+    "unit": "м³",
+    "tariff": 78.142857,
+    "amount": 32.82
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 424.11,
+    "unit": "кВт·ч",
+    "tariff": 8.30999,
+    "amount": 3524.35
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-12",
+    "resource": "gas",
+    "quantity": 149.4,
+    "unit": "м³",
+    "tariff": 8.0,
+    "amount": 1195.2
+  },
+  {
+    "branchId": "353485",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 0.47,
+    "unit": "м³",
+    "tariff": 78.12766,
+    "amount": 36.72
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 10260.31,
+    "unit": "кВт·ч",
+    "tariff": 6.635982,
+    "amount": 68087.23
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 2.36,
+    "unit": "м³",
+    "tariff": 39.851695,
+    "amount": 94.05
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 9249.01,
+    "unit": "кВт·ч",
+    "tariff": 6.659558,
+    "amount": 61594.32
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 2.34,
+    "unit": "м³",
+    "tariff": 39.850427,
+    "amount": 93.25
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 6570.67,
+    "unit": "кВт·ч",
+    "tariff": 6.613825,
+    "amount": 43457.26
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 2.35,
+    "unit": "м³",
+    "tariff": 39.851064,
+    "amount": 93.65
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 4326.33,
+    "unit": "кВт·ч",
+    "tariff": 6.705207,
+    "amount": 29008.94
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 2.3,
+    "unit": "м³",
+    "tariff": 39.852174,
+    "amount": 91.66
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 1911.94,
+    "unit": "кВт·ч",
+    "tariff": 6.722789,
+    "amount": 12853.57
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 2.0,
+    "unit": "м³",
+    "tariff": 39.85,
+    "amount": 79.7
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 1871.53,
+    "unit": "кВт·ч",
+    "tariff": 6.602566,
+    "amount": 12356.9
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 2.31,
+    "unit": "м³",
+    "tariff": 39.848485,
+    "amount": 92.05
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 1790.98,
+    "unit": "кВт·ч",
+    "tariff": 7.292527,
+    "amount": 13060.77
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 2.26,
+    "unit": "м³",
+    "tariff": 43.641593,
+    "amount": 98.63
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 1924.23,
+    "unit": "кВт·ч",
+    "tariff": 7.320518,
+    "amount": 14086.36
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 2.13,
+    "unit": "м³",
+    "tariff": 43.638498,
+    "amount": 92.95
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 1889.05,
+    "unit": "кВт·ч",
+    "tariff": 7.31482,
+    "amount": 13818.06
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 2.18,
+    "unit": "м³",
+    "tariff": 43.642202,
+    "amount": 95.14
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 3069.97,
+    "unit": "кВт·ч",
+    "tariff": 7.314153,
+    "amount": 22454.23
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 2.37,
+    "unit": "м³",
+    "tariff": 43.64135,
+    "amount": 103.43
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 6224.65,
+    "unit": "кВт·ч",
+    "tariff": 7.317329,
+    "amount": 45547.81
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 1.95,
+    "unit": "м³",
+    "tariff": 43.641026,
+    "amount": 85.1
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 8839.09,
+    "unit": "кВт·ч",
+    "tariff": 7.309178,
+    "amount": 64606.48
+  },
+  {
+    "branchId": "390010",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 1.96,
+    "unit": "м³",
+    "tariff": 43.637755,
+    "amount": 85.53
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 1794.02,
+    "unit": "кВт·ч",
+    "tariff": 6.676275,
+    "amount": 11977.37
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-01",
+    "resource": "heat",
+    "quantity": 8.938,
+    "unit": "Гкал",
+    "tariff": 3691.200492,
+    "amount": 32991.95
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 2.09,
+    "unit": "м³",
+    "tariff": 39.851675,
+    "amount": 83.29
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 1823.65,
+    "unit": "кВт·ч",
+    "tariff": 6.682911,
+    "amount": 12187.29
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-02",
+    "resource": "heat",
+    "quantity": 7.937,
+    "unit": "Гкал",
+    "tariff": 3691.199446,
+    "amount": 29297.05
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 1.97,
+    "unit": "м³",
+    "tariff": 39.847716,
+    "amount": 78.5
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 1866.05,
+    "unit": "кВт·ч",
+    "tariff": 6.644559,
+    "amount": 12399.08
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-03",
+    "resource": "heat",
+    "quantity": 5.463,
+    "unit": "Гкал",
+    "tariff": 3691.200805,
+    "amount": 20165.03
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 2.0,
+    "unit": "м³",
+    "tariff": 39.85,
+    "amount": 79.7
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 1828.75,
+    "unit": "кВт·ч",
+    "tariff": 6.60467,
+    "amount": 12078.29
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-04",
+    "resource": "heat",
+    "quantity": 2.72,
+    "unit": "Гкал",
+    "tariff": 3691.198529,
+    "amount": 10040.06
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 2.11,
+    "unit": "м³",
+    "tariff": 39.848341,
+    "amount": 84.08
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 1769.99,
+    "unit": "кВт·ч",
+    "tariff": 6.681207,
+    "amount": 11825.67
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-05",
+    "resource": "heat",
+    "quantity": 0.024,
+    "unit": "Гкал",
+    "tariff": 3691.25,
+    "amount": 88.59
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 2.06,
+    "unit": "м³",
+    "tariff": 39.849515,
+    "amount": 82.09
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 1834.8,
+    "unit": "кВт·ч",
+    "tariff": 6.69243,
+    "amount": 12279.27
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-06",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 2.13,
+    "unit": "м³",
+    "tariff": 39.849765,
+    "amount": 84.88
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 1855.54,
+    "unit": "кВт·ч",
+    "tariff": 7.271646,
+    "amount": 13492.83
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-07",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 1.92,
+    "unit": "м³",
+    "tariff": 43.640625,
+    "amount": 83.79
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 1803.45,
+    "unit": "кВт·ч",
+    "tariff": 7.226277,
+    "amount": 13032.23
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-08",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 2.33,
+    "unit": "м³",
+    "tariff": 43.639485,
+    "amount": 101.68
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 1780.31,
+    "unit": "кВт·ч",
+    "tariff": 7.308182,
+    "amount": 13010.83
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-09",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 2.09,
+    "unit": "м³",
+    "tariff": 43.641148,
+    "amount": 91.21
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 1814.37,
+    "unit": "кВт·ч",
+    "tariff": 7.25125,
+    "amount": 13156.45
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-10",
+    "resource": "heat",
+    "quantity": 1.287,
+    "unit": "Гкал",
+    "tariff": 4041.857032,
+    "amount": 5201.87
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 2.29,
+    "unit": "м³",
+    "tariff": 43.641921,
+    "amount": 99.94
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 1763.35,
+    "unit": "кВт·ч",
+    "tariff": 7.269669,
+    "amount": 12818.97
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-11",
+    "resource": "heat",
+    "quantity": 4.959,
+    "unit": "Гкал",
+    "tariff": 4041.859246,
+    "amount": 20043.58
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 2.39,
+    "unit": "м³",
+    "tariff": 43.640167,
+    "amount": 104.3
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 1807.94,
+    "unit": "кВт·ч",
+    "tariff": 7.369631,
+    "amount": 13323.85
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-12",
+    "resource": "heat",
+    "quantity": 7.908,
+    "unit": "Гкал",
+    "tariff": 4041.860142,
+    "amount": 31963.03
+  },
+  {
+    "branchId": "390013",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 1.9,
+    "unit": "м³",
+    "tariff": 43.642105,
+    "amount": 82.92
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 1333.23,
+    "unit": "кВт·ч",
+    "tariff": 6.624041,
+    "amount": 8831.37
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-01",
+    "resource": "gas",
+    "quantity": 765.1,
+    "unit": "м³",
+    "tariff": 8.629996,
+    "amount": 6602.81
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 4.11,
+    "unit": "м³",
+    "tariff": 39.849148,
+    "amount": 163.78
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 1366.51,
+    "unit": "кВт·ч",
+    "tariff": 6.659212,
+    "amount": 9099.88
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-02",
+    "resource": "gas",
+    "quantity": 747.6,
+    "unit": "м³",
+    "tariff": 8.630003,
+    "amount": 6451.79
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 3.45,
+    "unit": "м³",
+    "tariff": 39.849275,
+    "amount": 137.48
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 1381.32,
+    "unit": "кВт·ч",
+    "tariff": 6.644384,
+    "amount": 9178.02
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-03",
+    "resource": "gas",
+    "quantity": 475.0,
+    "unit": "м³",
+    "tariff": 8.63,
+    "amount": 4099.25
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 4.3,
+    "unit": "м³",
+    "tariff": 39.848837,
+    "amount": 171.35
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 1368.5,
+    "unit": "кВт·ч",
+    "tariff": 6.69544,
+    "amount": 9162.71
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-04",
+    "resource": "gas",
+    "quantity": 255.0,
+    "unit": "м³",
+    "tariff": 8.63,
+    "amount": 2200.65
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 3.61,
+    "unit": "м³",
+    "tariff": 39.850416,
+    "amount": 143.86
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 1366.55,
+    "unit": "кВт·ч",
+    "tariff": 6.682683,
+    "amount": 9132.22
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-05",
+    "resource": "gas",
+    "quantity": 19.9,
+    "unit": "м³",
+    "tariff": 8.630151,
+    "amount": 171.74
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 3.47,
+    "unit": "м³",
+    "tariff": 39.850144,
+    "amount": 138.28
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 1318.26,
+    "unit": "кВт·ч",
+    "tariff": 6.710467,
+    "amount": 8846.14
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-06",
+    "resource": "gas",
+    "quantity": 18.2,
+    "unit": "м³",
+    "tariff": 8.63022,
+    "amount": 157.07
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 4.31,
+    "unit": "м³",
+    "tariff": 39.849188,
+    "amount": 171.75
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 1348.0,
+    "unit": "кВт·ч",
+    "tariff": 7.23365,
+    "amount": 9750.96
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-07",
+    "resource": "gas",
+    "quantity": 18.8,
+    "unit": "м³",
+    "tariff": 9.45,
+    "amount": 177.66
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 3.44,
+    "unit": "м³",
+    "tariff": 43.639535,
+    "amount": 150.12
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 1293.57,
+    "unit": "кВт·ч",
+    "tariff": 7.272177,
+    "amount": 9407.07
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-08",
+    "resource": "gas",
+    "quantity": 18.4,
+    "unit": "м³",
+    "tariff": 9.45,
+    "amount": 173.88
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 3.43,
+    "unit": "м³",
+    "tariff": 43.641399,
+    "amount": 149.69
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 1315.9,
+    "unit": "кВт·ч",
+    "tariff": 7.266912,
+    "amount": 9562.53
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-09",
+    "resource": "gas",
+    "quantity": 18.5,
+    "unit": "м³",
+    "tariff": 9.44973,
+    "amount": 174.82
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 3.64,
+    "unit": "м³",
+    "tariff": 43.64011,
+    "amount": 158.85
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 1342.1,
+    "unit": "кВт·ч",
+    "tariff": 7.222167,
+    "amount": 9692.87
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-10",
+    "resource": "gas",
+    "quantity": 123.3,
+    "unit": "м³",
+    "tariff": 9.449959,
+    "amount": 1165.18
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 4.2,
+    "unit": "м³",
+    "tariff": 43.640476,
+    "amount": 183.29
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 1342.04,
+    "unit": "кВт·ч",
+    "tariff": 7.207982,
+    "amount": 9673.4
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-11",
+    "resource": "gas",
+    "quantity": 427.9,
+    "unit": "м³",
+    "tariff": 9.449988,
+    "amount": 4043.65
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 3.99,
+    "unit": "м³",
+    "tariff": 43.639098,
+    "amount": 174.12
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 1345.57,
+    "unit": "кВт·ч",
+    "tariff": 7.236249,
+    "amount": 9736.88
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-12",
+    "resource": "gas",
+    "quantity": 717.8,
+    "unit": "м³",
+    "tariff": 9.45,
+    "amount": 6783.21
+  },
+  {
+    "branchId": "390015",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 3.63,
+    "unit": "м³",
+    "tariff": 43.639118,
+    "amount": 158.41
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 449.06,
+    "unit": "кВт·ч",
+    "tariff": 7.359996,
+    "amount": 3305.08
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-01",
+    "resource": "gas",
+    "quantity": 284.7,
+    "unit": "м³",
+    "tariff": 8.629996,
+    "amount": 2456.96
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 0.83,
+    "unit": "м³",
+    "tariff": 39.855422,
+    "amount": 33.08
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 468.61,
+    "unit": "кВт·ч",
+    "tariff": 7.360001,
+    "amount": 3448.97
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-02",
+    "resource": "gas",
+    "quantity": 253.6,
+    "unit": "м³",
+    "tariff": 8.630008,
+    "amount": 2188.57
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 0.82,
+    "unit": "м³",
+    "tariff": 39.853659,
+    "amount": 32.68
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 478.13,
+    "unit": "кВт·ч",
+    "tariff": 7.360007,
+    "amount": 3519.04
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-03",
+    "resource": "gas",
+    "quantity": 183.8,
+    "unit": "м³",
+    "tariff": 8.629978,
+    "amount": 1586.19
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 0.9,
+    "unit": "м³",
+    "tariff": 39.855556,
+    "amount": 35.87
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 466.2,
+    "unit": "кВт·ч",
+    "tariff": 7.359996,
+    "amount": 3431.23
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-04",
+    "resource": "gas",
+    "quantity": 99.1,
+    "unit": "м³",
+    "tariff": 8.62997,
+    "amount": 855.23
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 0.78,
+    "unit": "м³",
+    "tariff": 39.846154,
+    "amount": 31.08
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 443.39,
+    "unit": "кВт·ч",
+    "tariff": 7.359999,
+    "amount": 3263.35
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-05",
+    "resource": "gas",
+    "quantity": 19.4,
+    "unit": "м³",
+    "tariff": 8.629897,
+    "amount": 167.42
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 0.77,
+    "unit": "м³",
+    "tariff": 39.844156,
+    "amount": 30.68
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 468.42,
+    "unit": "кВт·ч",
+    "tariff": 7.359997,
+    "amount": 3447.57
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-06",
+    "resource": "gas",
+    "quantity": 17.3,
+    "unit": "м³",
+    "tariff": 8.630058,
+    "amount": 149.3
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 0.77,
+    "unit": "м³",
+    "tariff": 39.844156,
+    "amount": 30.68
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 447.27,
+    "unit": "кВт·ч",
+    "tariff": 8.060008,
+    "amount": 3605.0
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-07",
+    "resource": "gas",
+    "quantity": 17.2,
+    "unit": "м³",
+    "tariff": 9.45,
+    "amount": 162.54
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 0.82,
+    "unit": "м³",
+    "tariff": 43.634146,
+    "amount": 35.78
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 461.6,
+    "unit": "кВт·ч",
+    "tariff": 8.060009,
+    "amount": 3720.5
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-08",
+    "resource": "gas",
+    "quantity": 18.0,
+    "unit": "м³",
+    "tariff": 9.45,
+    "amount": 170.1
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 0.95,
+    "unit": "м³",
+    "tariff": 43.642105,
+    "amount": 41.46
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 469.4,
+    "unit": "кВт·ч",
+    "tariff": 8.059991,
+    "amount": 3783.36
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-09",
+    "resource": "gas",
+    "quantity": 18.1,
+    "unit": "м³",
+    "tariff": 9.449724,
+    "amount": 171.04
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 0.89,
+    "unit": "м³",
+    "tariff": 43.640449,
+    "amount": 38.84
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 461.93,
+    "unit": "кВт·ч",
+    "tariff": 8.060009,
+    "amount": 3723.16
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-10",
+    "resource": "gas",
+    "quantity": 56.7,
+    "unit": "м³",
+    "tariff": 9.449912,
+    "amount": 535.81
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 0.91,
+    "unit": "м³",
+    "tariff": 43.637363,
+    "amount": 39.71
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 479.48,
+    "unit": "кВт·ч",
+    "tariff": 8.060003,
+    "amount": 3864.61
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-11",
+    "resource": "gas",
+    "quantity": 156.1,
+    "unit": "м³",
+    "tariff": 9.449968,
+    "amount": 1475.14
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 0.78,
+    "unit": "м³",
+    "tariff": 43.641026,
+    "amount": 34.04
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 472.72,
+    "unit": "кВт·ч",
+    "tariff": 8.059993,
+    "amount": 3810.12
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-12",
+    "resource": "gas",
+    "quantity": 264.6,
+    "unit": "м³",
+    "tariff": 9.45,
+    "amount": 2500.47
+  },
+  {
+    "branchId": "391067",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 0.76,
+    "unit": "м³",
+    "tariff": 43.644737,
+    "amount": 33.17
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 406.56,
+    "unit": "кВт·ч",
+    "tariff": 7.359996,
+    "amount": 2992.28
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-01",
+    "resource": "gas",
+    "quantity": 245.0,
+    "unit": "м³",
+    "tariff": 8.63,
+    "amount": 2114.35
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 0.87,
+    "unit": "м³",
+    "tariff": 39.850575,
+    "amount": 34.67
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 419.96,
+    "unit": "кВт·ч",
+    "tariff": 7.36001,
+    "amount": 3090.91
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-02",
+    "resource": "gas",
+    "quantity": 222.0,
+    "unit": "м³",
+    "tariff": 8.63,
+    "amount": 1915.86
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 0.76,
+    "unit": "м³",
+    "tariff": 39.855263,
+    "amount": 30.29
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 398.47,
+    "unit": "кВт·ч",
+    "tariff": 7.360002,
+    "amount": 2932.74
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-03",
+    "resource": "gas",
+    "quantity": 157.4,
+    "unit": "м³",
+    "tariff": 8.629987,
+    "amount": 1358.36
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 0.87,
+    "unit": "м³",
+    "tariff": 39.850575,
+    "amount": 34.67
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 421.31,
+    "unit": "кВт·ч",
+    "tariff": 7.359996,
+    "amount": 3100.84
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-04",
+    "resource": "gas",
+    "quantity": 93.1,
+    "unit": "м³",
+    "tariff": 8.629968,
+    "amount": 803.45
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 0.89,
+    "unit": "м³",
+    "tariff": 39.853933,
+    "amount": 35.47
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 391.33,
+    "unit": "кВт·ч",
+    "tariff": 7.360003,
+    "amount": 2880.19
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-05",
+    "resource": "gas",
+    "quantity": 18.9,
+    "unit": "м³",
+    "tariff": 8.630159,
+    "amount": 163.11
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 0.77,
+    "unit": "м³",
+    "tariff": 39.844156,
+    "amount": 30.68
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 407.22,
+    "unit": "кВт·ч",
+    "tariff": 7.360002,
+    "amount": 2997.14
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-06",
+    "resource": "gas",
+    "quantity": 18.8,
+    "unit": "м³",
+    "tariff": 8.629787,
+    "amount": 162.24
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 0.89,
+    "unit": "м³",
+    "tariff": 39.853933,
+    "amount": 35.47
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 416.84,
+    "unit": "кВт·ч",
+    "tariff": 8.059999,
+    "amount": 3359.73
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-07",
+    "resource": "gas",
+    "quantity": 18.5,
+    "unit": "м³",
+    "tariff": 9.44973,
+    "amount": 174.82
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 0.76,
+    "unit": "м³",
+    "tariff": 43.644737,
+    "amount": 33.17
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 393.12,
+    "unit": "кВт·ч",
+    "tariff": 8.060007,
+    "amount": 3168.55
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-08",
+    "resource": "gas",
+    "quantity": 17.9,
+    "unit": "м³",
+    "tariff": 9.449721,
+    "amount": 169.15
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 0.84,
+    "unit": "м³",
+    "tariff": 43.642857,
+    "amount": 36.66
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 411.46,
+    "unit": "кВт·ч",
+    "tariff": 8.060006,
+    "amount": 3316.37
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-09",
+    "resource": "gas",
+    "quantity": 18.6,
+    "unit": "м³",
+    "tariff": 9.45,
+    "amount": 175.77
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 0.86,
+    "unit": "м³",
+    "tariff": 43.639535,
+    "amount": 37.53
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 395.49,
+    "unit": "кВт·ч",
+    "tariff": 8.060002,
+    "amount": 3187.65
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-10",
+    "resource": "gas",
+    "quantity": 51.7,
+    "unit": "м³",
+    "tariff": 9.449903,
+    "amount": 488.56
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 0.85,
+    "unit": "м³",
+    "tariff": 43.635294,
+    "amount": 37.09
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 410.93,
+    "unit": "кВт·ч",
+    "tariff": 8.06001,
+    "amount": 3312.1
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-11",
+    "resource": "gas",
+    "quantity": 142.2,
+    "unit": "м³",
+    "tariff": 9.45,
+    "amount": 1343.79
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 0.83,
+    "unit": "м³",
+    "tariff": 43.638554,
+    "amount": 36.22
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 415.83,
+    "unit": "кВт·ч",
+    "tariff": 8.06,
+    "amount": 3351.59
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-12",
+    "resource": "gas",
+    "quantity": 222.6,
+    "unit": "м³",
+    "tariff": 9.45,
+    "amount": 2103.57
+  },
+  {
+    "branchId": "391480",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 0.94,
+    "unit": "м³",
+    "tariff": 43.638298,
+    "amount": 41.02
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 759.09,
+    "unit": "кВт·ч",
+    "tariff": 7.359997,
+    "amount": 5586.9
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-01",
+    "resource": "gas",
+    "quantity": 467.0,
+    "unit": "м³",
+    "tariff": 8.63,
+    "amount": 4030.21
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 0.94,
+    "unit": "м³",
+    "tariff": 39.851064,
+    "amount": 37.46
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 772.43,
+    "unit": "кВт·ч",
+    "tariff": 7.359994,
+    "amount": 5685.08
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-02",
+    "resource": "gas",
+    "quantity": 413.8,
+    "unit": "м³",
+    "tariff": 8.62999,
+    "amount": 3571.09
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 0.87,
+    "unit": "м³",
+    "tariff": 39.850575,
+    "amount": 34.67
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 795.69,
+    "unit": "кВт·ч",
+    "tariff": 7.360002,
+    "amount": 5856.28
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-03",
+    "resource": "gas",
+    "quantity": 290.1,
+    "unit": "м³",
+    "tariff": 8.62999,
+    "amount": 2503.56
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 0.86,
+    "unit": "м³",
+    "tariff": 39.848837,
+    "amount": 34.27
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 781.67,
+    "unit": "кВт·ч",
+    "tariff": 7.359998,
+    "amount": 5753.09
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-04",
+    "resource": "gas",
+    "quantity": 157.8,
+    "unit": "м³",
+    "tariff": 8.629975,
+    "amount": 1361.81
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 0.8,
+    "unit": "м³",
+    "tariff": 39.85,
+    "amount": 31.88
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 789.31,
+    "unit": "кВт·ч",
+    "tariff": 7.359998,
+    "amount": 5809.32
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-05",
+    "resource": "gas",
+    "quantity": 19.4,
+    "unit": "м³",
+    "tariff": 8.629897,
+    "amount": 167.42
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 0.81,
+    "unit": "м³",
+    "tariff": 39.851852,
+    "amount": 32.28
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 763.55,
+    "unit": "кВт·ч",
+    "tariff": 7.360003,
+    "amount": 5619.73
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-06",
+    "resource": "gas",
+    "quantity": 17.7,
+    "unit": "м³",
+    "tariff": 8.629944,
+    "amount": 152.75
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 0.84,
+    "unit": "м³",
+    "tariff": 39.845238,
+    "amount": 33.47
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 775.81,
+    "unit": "кВт·ч",
+    "tariff": 8.060002,
+    "amount": 6253.03
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-07",
+    "resource": "gas",
+    "quantity": 18.9,
+    "unit": "м³",
+    "tariff": 9.449735,
+    "amount": 178.6
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 0.87,
+    "unit": "м³",
+    "tariff": 43.643678,
+    "amount": 37.97
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 762.67,
+    "unit": "кВт·ч",
+    "tariff": 8.06,
+    "amount": 6147.12
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-08",
+    "resource": "gas",
+    "quantity": 18.1,
+    "unit": "м³",
+    "tariff": 9.449724,
+    "amount": 171.04
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 0.81,
+    "unit": "м³",
+    "tariff": 43.641975,
+    "amount": 35.35
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 775.28,
+    "unit": "кВт·ч",
+    "tariff": 8.060004,
+    "amount": 6248.76
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-09",
+    "resource": "gas",
+    "quantity": 17.7,
+    "unit": "м³",
+    "tariff": 9.449718,
+    "amount": 167.26
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 0.86,
+    "unit": "м³",
+    "tariff": 43.639535,
+    "amount": 37.53
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 764.98,
+    "unit": "кВт·ч",
+    "tariff": 8.060002,
+    "amount": 6165.74
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-10",
+    "resource": "gas",
+    "quantity": 81.5,
+    "unit": "м³",
+    "tariff": 9.450061,
+    "amount": 770.18
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 0.91,
+    "unit": "м³",
+    "tariff": 43.637363,
+    "amount": 39.71
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 757.49,
+    "unit": "кВт·ч",
+    "tariff": 8.060001,
+    "amount": 6105.37
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-11",
+    "resource": "gas",
+    "quantity": 256.8,
+    "unit": "м³",
+    "tariff": 9.45,
+    "amount": 2426.76
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 0.85,
+    "unit": "м³",
+    "tariff": 43.635294,
+    "amount": 37.09
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 759.15,
+    "unit": "кВт·ч",
+    "tariff": 8.060001,
+    "amount": 6118.75
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-12",
+    "resource": "gas",
+    "quantity": 411.4,
+    "unit": "м³",
+    "tariff": 9.45,
+    "amount": 3887.73
+  },
+  {
+    "branchId": "391740",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 0.76,
+    "unit": "м³",
+    "tariff": 43.644737,
+    "amount": 33.17
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 1525.72,
+    "unit": "кВт·ч",
+    "tariff": 5.591458,
+    "amount": 8531.0
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-01",
+    "resource": "gas",
+    "quantity": 1134.1,
+    "unit": "м³",
+    "tariff": 8.470003,
+    "amount": 9605.83
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 3.29,
+    "unit": "м³",
+    "tariff": 38.519757,
+    "amount": 126.73
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 1534.78,
+    "unit": "кВт·ч",
+    "tariff": 5.609898,
+    "amount": 8609.96
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-02",
+    "resource": "gas",
+    "quantity": 977.0,
+    "unit": "м³",
+    "tariff": 8.47,
+    "amount": 8275.19
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 2.91,
+    "unit": "м³",
+    "tariff": 38.5189,
+    "amount": 112.09
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 1481.63,
+    "unit": "кВт·ч",
+    "tariff": 5.548268,
+    "amount": 8220.48
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-03",
+    "resource": "gas",
+    "quantity": 786.0,
+    "unit": "м³",
+    "tariff": 8.47,
+    "amount": 6657.42
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 3.01,
+    "unit": "м³",
+    "tariff": 38.521595,
+    "amount": 115.95
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 1439.89,
+    "unit": "кВт·ч",
+    "tariff": 5.601636,
+    "amount": 8065.74
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-04",
+    "resource": "gas",
+    "quantity": 414.2,
+    "unit": "м³",
+    "tariff": 8.46999,
+    "amount": 3508.27
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 2.85,
+    "unit": "м³",
+    "tariff": 38.519298,
+    "amount": 109.78
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 1480.22,
+    "unit": "кВт·ч",
+    "tariff": 5.554154,
+    "amount": 8221.37
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-05",
+    "resource": "gas",
+    "quantity": 24.6,
+    "unit": "м³",
+    "tariff": 8.469919,
+    "amount": 208.36
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 2.77,
+    "unit": "м³",
+    "tariff": 38.519856,
+    "amount": 106.7
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 1517.4,
+    "unit": "кВт·ч",
+    "tariff": 5.606505,
+    "amount": 8507.31
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-06",
+    "resource": "gas",
+    "quantity": 18.6,
+    "unit": "м³",
+    "tariff": 8.469892,
+    "amount": 157.54
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 3.32,
+    "unit": "м³",
+    "tariff": 38.521084,
+    "amount": 127.89
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 1426.97,
+    "unit": "кВт·ч",
+    "tariff": 6.134495,
+    "amount": 8753.74
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-07",
+    "resource": "gas",
+    "quantity": 18.1,
+    "unit": "м³",
+    "tariff": 9.28011,
+    "amount": 167.97
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 3.34,
+    "unit": "м³",
+    "tariff": 42.179641,
+    "amount": 140.88
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 1463.15,
+    "unit": "кВт·ч",
+    "tariff": 6.188183,
+    "amount": 9054.24
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-08",
+    "resource": "gas",
+    "quantity": 17.3,
+    "unit": "м³",
+    "tariff": 9.279769,
+    "amount": 160.54
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 3.36,
+    "unit": "м³",
+    "tariff": 42.178571,
+    "amount": 141.72
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 1475.89,
+    "unit": "кВт·ч",
+    "tariff": 6.203965,
+    "amount": 9156.37
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-09",
+    "resource": "gas",
+    "quantity": 17.8,
+    "unit": "м³",
+    "tariff": 9.279775,
+    "amount": 165.18
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 2.86,
+    "unit": "м³",
+    "tariff": 42.178322,
+    "amount": 120.63
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 1447.87,
+    "unit": "кВт·ч",
+    "tariff": 6.153646,
+    "amount": 8909.68
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-10",
+    "resource": "gas",
+    "quantity": 238.5,
+    "unit": "м³",
+    "tariff": 9.28,
+    "amount": 2213.28
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 3.29,
+    "unit": "м³",
+    "tariff": 42.179331,
+    "amount": 138.77
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 1505.36,
+    "unit": "кВт·ч",
+    "tariff": 6.186088,
+    "amount": 9312.29
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-11",
+    "resource": "gas",
+    "quantity": 603.5,
+    "unit": "м³",
+    "tariff": 9.28,
+    "amount": 5600.48
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 3.24,
+    "unit": "м³",
+    "tariff": 42.179012,
+    "amount": 136.66
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 1456.63,
+    "unit": "кВт·ч",
+    "tariff": 6.151665,
+    "amount": 8960.7
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-12",
+    "resource": "gas",
+    "quantity": 1024.1,
+    "unit": "м³",
+    "tariff": 9.280002,
+    "amount": 9503.65
+  },
+  {
+    "branchId": "420015",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 2.99,
+    "unit": "м³",
+    "tariff": 42.180602,
+    "amount": 126.12
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 11689.12,
+    "unit": "кВт·ч",
+    "tariff": 5.576175,
+    "amount": 65180.58
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 3.04,
+    "unit": "м³",
+    "tariff": 38.519737,
+    "amount": 117.1
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 10808.93,
+    "unit": "кВт·ч",
+    "tariff": 5.572142,
+    "amount": 60228.89
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 3.08,
+    "unit": "м³",
+    "tariff": 38.519481,
+    "amount": 118.64
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 8792.96,
+    "unit": "кВт·ч",
+    "tariff": 5.585932,
+    "amount": 49116.88
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 3.18,
+    "unit": "м³",
+    "tariff": 38.518868,
+    "amount": 122.49
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 5639.15,
+    "unit": "кВт·ч",
+    "tariff": 5.652618,
+    "amount": 31875.96
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 3.3,
+    "unit": "м³",
+    "tariff": 38.521212,
+    "amount": 127.12
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 2213.57,
+    "unit": "кВт·ч",
+    "tariff": 5.595712,
+    "amount": 12386.5
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 3.13,
+    "unit": "м³",
+    "tariff": 38.520767,
+    "amount": 120.57
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 2172.62,
+    "unit": "кВт·ч",
+    "tariff": 5.614074,
+    "amount": 12197.25
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 3.26,
+    "unit": "м³",
+    "tariff": 38.521472,
+    "amount": 125.58
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 2198.4,
+    "unit": "кВт·ч",
+    "tariff": 6.135426,
+    "amount": 13488.12
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 3.1,
+    "unit": "м³",
+    "tariff": 42.180645,
+    "amount": 130.76
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 2070.27,
+    "unit": "кВт·ч",
+    "tariff": 6.137697,
+    "amount": 12706.69
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 3.34,
+    "unit": "м³",
+    "tariff": 42.179641,
+    "amount": 140.88
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 2153.22,
+    "unit": "кВт·ч",
+    "tariff": 6.037437,
+    "amount": 12999.93
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 2.85,
+    "unit": "м³",
+    "tariff": 42.178947,
+    "amount": 120.21
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 3978.74,
+    "unit": "кВт·ч",
+    "tariff": 6.118623,
+    "amount": 24344.41
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 3.15,
+    "unit": "м³",
+    "tariff": 42.180952,
+    "amount": 132.87
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 7460.19,
+    "unit": "кВт·ч",
+    "tariff": 6.144953,
+    "amount": 45842.52
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 2.81,
+    "unit": "м³",
+    "tariff": 42.181495,
+    "amount": 118.53
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 11238.38,
+    "unit": "кВт·ч",
+    "tariff": 6.075255,
+    "amount": 68276.02
+  },
+  {
+    "branchId": "420138",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 2.97,
+    "unit": "м³",
+    "tariff": 42.178451,
+    "amount": 125.27
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 1850.64,
+    "unit": "кВт·ч",
+    "tariff": 5.652272,
+    "amount": 10460.32
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-01",
+    "resource": "heat",
+    "quantity": 8.932,
+    "unit": "Гкал",
+    "tariff": 3120.900134,
+    "amount": 27875.88
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 3.52,
+    "unit": "м³",
+    "tariff": 38.519886,
+    "amount": 135.59
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 1865.38,
+    "unit": "кВт·ч",
+    "tariff": 5.621128,
+    "amount": 10485.54
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-02",
+    "resource": "heat",
+    "quantity": 7.981,
+    "unit": "Гкал",
+    "tariff": 3120.899637,
+    "amount": 24907.9
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 3.26,
+    "unit": "м³",
+    "tariff": 38.521472,
+    "amount": 125.58
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 1751.38,
+    "unit": "кВт·ч",
+    "tariff": 5.579235,
+    "amount": 9771.36
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-03",
+    "resource": "heat",
+    "quantity": 6.282,
+    "unit": "Гкал",
+    "tariff": 3120.899395,
+    "amount": 19605.49
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 3.85,
+    "unit": "м³",
+    "tariff": 38.519481,
+    "amount": 148.3
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 1896.85,
+    "unit": "кВт·ч",
+    "tariff": 5.600627,
+    "amount": 10623.55
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-04",
+    "resource": "heat",
+    "quantity": 3.124,
+    "unit": "Гкал",
+    "tariff": 3120.899488,
+    "amount": 9749.69
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 3.85,
+    "unit": "м³",
+    "tariff": 38.519481,
+    "amount": 148.3
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 1812.51,
+    "unit": "кВт·ч",
+    "tariff": 5.663941,
+    "amount": 10265.95
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-05",
+    "resource": "heat",
+    "quantity": 0.024,
+    "unit": "Гкал",
+    "tariff": 3120.833333,
+    "amount": 74.9
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 3.48,
+    "unit": "м³",
+    "tariff": 38.520115,
+    "amount": 134.05
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 1796.17,
+    "unit": "кВт·ч",
+    "tariff": 5.560765,
+    "amount": 9988.08
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-06",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 3.69,
+    "unit": "м³",
+    "tariff": 38.520325,
+    "amount": 142.14
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 1823.81,
+    "unit": "кВт·ч",
+    "tariff": 6.219069,
+    "amount": 11342.4
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-07",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 3.12,
+    "unit": "м³",
+    "tariff": 42.179487,
+    "amount": 131.6
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 1836.79,
+    "unit": "кВт·ч",
+    "tariff": 6.067885,
+    "amount": 11145.43
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-08",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 3.75,
+    "unit": "м³",
+    "tariff": 42.181333,
+    "amount": 158.18
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 1818.07,
+    "unit": "кВт·ч",
+    "tariff": 6.186654,
+    "amount": 11247.77
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-09",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 3.13,
+    "unit": "м³",
+    "tariff": 42.178914,
+    "amount": 132.02
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 1850.82,
+    "unit": "кВт·ч",
+    "tariff": 6.156628,
+    "amount": 11394.81
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-10",
+    "resource": "heat",
+    "quantity": 1.823,
+    "unit": "Гкал",
+    "tariff": 3417.388919,
+    "amount": 6229.9
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 3.32,
+    "unit": "м³",
+    "tariff": 42.180723,
+    "amount": 140.04
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 1847.66,
+    "unit": "кВт·ч",
+    "tariff": 6.108976,
+    "amount": 11287.31
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-11",
+    "resource": "heat",
+    "quantity": 5.166,
+    "unit": "Гкал",
+    "tariff": 3417.390631,
+    "amount": 17654.24
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 3.69,
+    "unit": "м³",
+    "tariff": 42.178862,
+    "amount": 155.64
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 1809.26,
+    "unit": "кВт·ч",
+    "tariff": 6.077977,
+    "amount": 10996.64
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-12",
+    "resource": "heat",
+    "quantity": 8.766,
+    "unit": "Гкал",
+    "tariff": 3417.389916,
+    "amount": 29956.84
+  },
+  {
+    "branchId": "421000",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 3.52,
+    "unit": "м³",
+    "tariff": 42.178977,
+    "amount": 148.47
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 403.05,
+    "unit": "кВт·ч",
+    "tariff": 5.889989,
+    "amount": 2373.96
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-01",
+    "resource": "gas",
+    "quantity": 256.9,
+    "unit": "м³",
+    "tariff": 8.469988,
+    "amount": 2175.94
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 0.78,
+    "unit": "м³",
+    "tariff": 38.525641,
+    "amount": 30.05
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 388.88,
+    "unit": "кВт·ч",
+    "tariff": 5.889992,
+    "amount": 2290.5
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-02",
+    "resource": "gas",
+    "quantity": 241.9,
+    "unit": "м³",
+    "tariff": 8.469988,
+    "amount": 2048.89
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 0.89,
+    "unit": "м³",
+    "tariff": 38.516854,
+    "amount": 34.28
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 402.44,
+    "unit": "кВт·ч",
+    "tariff": 5.889996,
+    "amount": 2370.37
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-03",
+    "resource": "gas",
+    "quantity": 181.2,
+    "unit": "м³",
+    "tariff": 8.469978,
+    "amount": 1534.76
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 0.88,
+    "unit": "м³",
+    "tariff": 38.522727,
+    "amount": 33.9
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 378.15,
+    "unit": "кВт·ч",
+    "tariff": 5.889991,
+    "amount": 2227.3
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-04",
+    "resource": "gas",
+    "quantity": 106.4,
+    "unit": "м³",
+    "tariff": 8.470019,
+    "amount": 901.21
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 0.91,
+    "unit": "м³",
+    "tariff": 38.516484,
+    "amount": 35.05
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 416.53,
+    "unit": "кВт·ч",
+    "tariff": 5.889996,
+    "amount": 2453.36
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-05",
+    "resource": "gas",
+    "quantity": 18.5,
+    "unit": "м³",
+    "tariff": 8.47027,
+    "amount": 156.7
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 0.84,
+    "unit": "м³",
+    "tariff": 38.52381,
+    "amount": 32.36
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 410.53,
+    "unit": "кВт·ч",
+    "tariff": 5.889996,
+    "amount": 2418.02
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-06",
+    "resource": "gas",
+    "quantity": 18.6,
+    "unit": "м³",
+    "tariff": 8.469892,
+    "amount": 157.54
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 0.88,
+    "unit": "м³",
+    "tariff": 38.522727,
+    "amount": 33.9
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 393.82,
+    "unit": "кВт·ч",
+    "tariff": 6.450003,
+    "amount": 2540.14
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-07",
+    "resource": "gas",
+    "quantity": 17.8,
+    "unit": "м³",
+    "tariff": 9.279775,
+    "amount": 165.18
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 0.82,
+    "unit": "м³",
+    "tariff": 42.182927,
+    "amount": 34.59
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 381.2,
+    "unit": "кВт·ч",
+    "tariff": 6.45,
+    "amount": 2458.74
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-08",
+    "resource": "gas",
+    "quantity": 18.4,
+    "unit": "м³",
+    "tariff": 9.279891,
+    "amount": 170.75
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 0.86,
+    "unit": "м³",
+    "tariff": 42.174419,
+    "amount": 36.27
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 405.18,
+    "unit": "кВт·ч",
+    "tariff": 6.449998,
+    "amount": 2613.41
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-09",
+    "resource": "gas",
+    "quantity": 17.7,
+    "unit": "м³",
+    "tariff": 9.280226,
+    "amount": 164.26
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 0.85,
+    "unit": "м³",
+    "tariff": 42.176471,
+    "amount": 35.85
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 394.51,
+    "unit": "кВт·ч",
+    "tariff": 6.450001,
+    "amount": 2544.59
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-10",
+    "resource": "gas",
+    "quantity": 65.5,
+    "unit": "м³",
+    "tariff": 9.28,
+    "amount": 607.84
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 0.92,
+    "unit": "м³",
+    "tariff": 42.184783,
+    "amount": 38.81
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 412.59,
+    "unit": "кВт·ч",
+    "tariff": 6.450011,
+    "amount": 2661.21
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-11",
+    "resource": "gas",
+    "quantity": 147.0,
+    "unit": "м³",
+    "tariff": 9.28,
+    "amount": 1364.16
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 0.78,
+    "unit": "м³",
+    "tariff": 42.179487,
+    "amount": 32.9
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 389.69,
+    "unit": "кВт·ч",
+    "tariff": 6.449999,
+    "amount": 2513.5
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-12",
+    "resource": "gas",
+    "quantity": 251.6,
+    "unit": "м³",
+    "tariff": 9.280008,
+    "amount": 2334.85
+  },
+  {
+    "branchId": "422005",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 0.89,
+    "unit": "м³",
+    "tariff": 42.179775,
+    "amount": 37.54
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 2456.45,
+    "unit": "кВт·ч",
+    "tariff": 5.599544,
+    "amount": 13755.0
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 1.17,
+    "unit": "м³",
+    "tariff": 38.521368,
+    "amount": 45.07
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 2383.5,
+    "unit": "кВт·ч",
+    "tariff": 5.571492,
+    "amount": 13279.65
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 1.22,
+    "unit": "м³",
+    "tariff": 38.516393,
+    "amount": 46.99
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 1873.81,
+    "unit": "кВт·ч",
+    "tariff": 5.621018,
+    "amount": 10532.72
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 1.21,
+    "unit": "м³",
+    "tariff": 38.520661,
+    "amount": 46.61
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 1210.87,
+    "unit": "кВт·ч",
+    "tariff": 5.519263,
+    "amount": 6683.11
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 1.27,
+    "unit": "м³",
+    "tariff": 38.519685,
+    "amount": 48.92
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 484.19,
+    "unit": "кВт·ч",
+    "tariff": 5.5895,
+    "amount": 2706.38
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 1.31,
+    "unit": "м³",
+    "tariff": 38.519084,
+    "amount": 50.46
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 478.89,
+    "unit": "кВт·ч",
+    "tariff": 5.558479,
+    "amount": 2661.9
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 1.38,
+    "unit": "м³",
+    "tariff": 38.521739,
+    "amount": 53.16
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 483.09,
+    "unit": "кВт·ч",
+    "tariff": 6.179635,
+    "amount": 2985.32
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 1.33,
+    "unit": "м³",
+    "tariff": 42.180451,
+    "amount": 56.1
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 474.52,
+    "unit": "кВт·ч",
+    "tariff": 6.213921,
+    "amount": 2948.63
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 1.35,
+    "unit": "м³",
+    "tariff": 42.177778,
+    "amount": 56.94
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 463.73,
+    "unit": "кВт·ч",
+    "tariff": 6.128049,
+    "amount": 2841.76
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 1.31,
+    "unit": "м³",
+    "tariff": 42.183206,
+    "amount": 55.26
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 882.17,
+    "unit": "кВт·ч",
+    "tariff": 6.090549,
+    "amount": 5372.9
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 1.33,
+    "unit": "м³",
+    "tariff": 42.180451,
+    "amount": 56.1
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 1606.9,
+    "unit": "кВт·ч",
+    "tariff": 6.09817,
+    "amount": 9799.15
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 1.34,
+    "unit": "м³",
+    "tariff": 42.179104,
+    "amount": 56.52
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 2460.42,
+    "unit": "кВт·ч",
+    "tariff": 6.178027,
+    "amount": 15200.54
+  },
+  {
+    "branchId": "422025",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 1.35,
+    "unit": "м³",
+    "tariff": 42.177778,
+    "amount": 56.94
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 540.22,
+    "unit": "кВт·ч",
+    "tariff": 5.890008,
+    "amount": 3181.9
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-01",
+    "resource": "gas",
+    "quantity": 352.8,
+    "unit": "м³",
+    "tariff": 8.470011,
+    "amount": 2988.22
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 0.43,
+    "unit": "м³",
+    "tariff": 38.511628,
+    "amount": 16.56
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 567.25,
+    "unit": "кВт·ч",
+    "tariff": 5.889996,
+    "amount": 3341.1
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-02",
+    "resource": "gas",
+    "quantity": 315.3,
+    "unit": "м³",
+    "tariff": 8.469997,
+    "amount": 2670.59
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 0.39,
+    "unit": "м³",
+    "tariff": 38.512821,
+    "amount": 15.02
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 576.05,
+    "unit": "кВт·ч",
+    "tariff": 5.889992,
+    "amount": 3392.93
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-03",
+    "resource": "gas",
+    "quantity": 240.2,
+    "unit": "м³",
+    "tariff": 8.469983,
+    "amount": 2034.49
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 0.41,
+    "unit": "м³",
+    "tariff": 38.512195,
+    "amount": 15.79
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 544.52,
+    "unit": "кВт·ч",
+    "tariff": 5.889995,
+    "amount": 3207.22
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-04",
+    "resource": "gas",
+    "quantity": 135.8,
+    "unit": "м³",
+    "tariff": 8.470029,
+    "amount": 1150.23
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 0.41,
+    "unit": "м³",
+    "tariff": 38.512195,
+    "amount": 15.79
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 535.14,
+    "unit": "кВт·ч",
+    "tariff": 5.889991,
+    "amount": 3151.97
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-05",
+    "resource": "gas",
+    "quantity": 18.6,
+    "unit": "м³",
+    "tariff": 8.469892,
+    "amount": 157.54
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 0.48,
+    "unit": "м³",
+    "tariff": 38.520833,
+    "amount": 18.49
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 533.03,
+    "unit": "кВт·ч",
+    "tariff": 5.890006,
+    "amount": 3139.55
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-06",
+    "resource": "gas",
+    "quantity": 17.3,
+    "unit": "м³",
+    "tariff": 8.469942,
+    "amount": 146.53
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 0.44,
+    "unit": "м³",
+    "tariff": 38.522727,
+    "amount": 16.95
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 561.45,
+    "unit": "кВт·ч",
+    "tariff": 6.449996,
+    "amount": 3621.35
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-07",
+    "resource": "gas",
+    "quantity": 18.3,
+    "unit": "м³",
+    "tariff": 9.279781,
+    "amount": 169.82
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 0.47,
+    "unit": "м³",
+    "tariff": 42.170213,
+    "amount": 19.82
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 528.96,
+    "unit": "кВт·ч",
+    "tariff": 6.449996,
+    "amount": 3411.79
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-08",
+    "resource": "gas",
+    "quantity": 18.2,
+    "unit": "м³",
+    "tariff": 9.28022,
+    "amount": 168.9
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 0.39,
+    "unit": "м³",
+    "tariff": 42.179487,
+    "amount": 16.45
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 566.07,
+    "unit": "кВт·ч",
+    "tariff": 6.449997,
+    "amount": 3651.15
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-09",
+    "resource": "gas",
+    "quantity": 18.0,
+    "unit": "м³",
+    "tariff": 9.28,
+    "amount": 167.04
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 0.46,
+    "unit": "м³",
+    "tariff": 42.173913,
+    "amount": 19.4
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 578.83,
+    "unit": "кВт·ч",
+    "tariff": 6.449994,
+    "amount": 3733.45
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-10",
+    "resource": "gas",
+    "quantity": 84.2,
+    "unit": "м³",
+    "tariff": 9.280048,
+    "amount": 781.38
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 0.38,
+    "unit": "м³",
+    "tariff": 42.184211,
+    "amount": 16.03
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 530.18,
+    "unit": "кВт·ч",
+    "tariff": 6.449998,
+    "amount": 3419.66
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-11",
+    "resource": "gas",
+    "quantity": 197.2,
+    "unit": "м³",
+    "tariff": 9.28002,
+    "amount": 1830.02
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 0.39,
+    "unit": "м³",
+    "tariff": 42.179487,
+    "amount": 16.45
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 554.43,
+    "unit": "кВт·ч",
+    "tariff": 6.449994,
+    "amount": 3576.07
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-12",
+    "resource": "gas",
+    "quantity": 344.1,
+    "unit": "м³",
+    "tariff": 9.280006,
+    "amount": 3193.25
+  },
+  {
+    "branchId": "423881",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 0.42,
+    "unit": "м³",
+    "tariff": 42.190476,
+    "amount": 17.72
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 8903.1,
+    "unit": "кВт·ч",
+    "tariff": 5.403523,
+    "amount": 48108.11
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 2.88,
+    "unit": "м³",
+    "tariff": 28.909722,
+    "amount": 83.26
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 7322.91,
+    "unit": "кВт·ч",
+    "tariff": 5.474434,
+    "amount": 40088.79
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 2.47,
+    "unit": "м³",
+    "tariff": 28.910931,
+    "amount": 71.41
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 6202.21,
+    "unit": "кВт·ч",
+    "tariff": 5.480867,
+    "amount": 33993.49
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 2.55,
+    "unit": "м³",
+    "tariff": 28.909804,
+    "amount": 73.72
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 3466.51,
+    "unit": "кВт·ч",
+    "tariff": 5.471437,
+    "amount": 18966.79
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 2.56,
+    "unit": "м³",
+    "tariff": 28.910156,
+    "amount": 74.01
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 1857.82,
+    "unit": "кВт·ч",
+    "tariff": 5.451163,
+    "amount": 10127.28
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 2.67,
+    "unit": "м³",
+    "tariff": 28.910112,
+    "amount": 77.19
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 1283.62,
+    "unit": "кВт·ч",
+    "tariff": 5.454176,
+    "amount": 7001.09
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 2.77,
+    "unit": "м³",
+    "tariff": 28.909747,
+    "amount": 80.08
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 1329.22,
+    "unit": "кВт·ч",
+    "tariff": 5.911106,
+    "amount": 7857.16
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 2.64,
+    "unit": "м³",
+    "tariff": 31.659091,
+    "amount": 83.58
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 1342.15,
+    "unit": "кВт·ч",
+    "tariff": 5.888753,
+    "amount": 7903.59
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 2.49,
+    "unit": "м³",
+    "tariff": 31.658635,
+    "amount": 78.83
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 1382.58,
+    "unit": "кВт·ч",
+    "tariff": 5.977072,
+    "amount": 8263.78
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 2.31,
+    "unit": "м³",
+    "tariff": 31.658009,
+    "amount": 73.13
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 3912.2,
+    "unit": "кВт·ч",
+    "tariff": 5.961656,
+    "amount": 23323.19
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 2.56,
+    "unit": "м³",
+    "tariff": 31.660156,
+    "amount": 81.05
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 5072.07,
+    "unit": "кВт·ч",
+    "tariff": 5.946243,
+    "amount": 30159.76
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 2.29,
+    "unit": "м³",
+    "tariff": 31.659389,
+    "amount": 72.5
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 8164.83,
+    "unit": "кВт·ч",
+    "tariff": 5.9345,
+    "amount": 48454.18
+  },
+  {
+    "branchId": "630073",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 2.5,
+    "unit": "м³",
+    "tariff": 31.66,
+    "amount": 79.15
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 13654.9,
+    "unit": "кВт·ч",
+    "tariff": 5.461024,
+    "amount": 74569.73
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 1.98,
+    "unit": "м³",
+    "tariff": 28.909091,
+    "amount": 57.24
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 10964.29,
+    "unit": "кВт·ч",
+    "tariff": 5.484924,
+    "amount": 60138.3
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 2.39,
+    "unit": "м³",
+    "tariff": 28.90795,
+    "amount": 69.09
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 9028.94,
+    "unit": "кВт·ч",
+    "tariff": 5.417474,
+    "amount": 48914.05
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 2.13,
+    "unit": "м³",
+    "tariff": 28.910798,
+    "amount": 61.58
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 4855.77,
+    "unit": "кВт·ч",
+    "tariff": 5.471806,
+    "amount": 26569.83
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 2.25,
+    "unit": "м³",
+    "tariff": 28.911111,
+    "amount": 65.05
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 2803.43,
+    "unit": "кВт·ч",
+    "tariff": 5.471633,
+    "amount": 15339.34
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 2.08,
+    "unit": "м³",
+    "tariff": 28.908654,
+    "amount": 60.13
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 1977.59,
+    "unit": "кВт·ч",
+    "tariff": 5.439029,
+    "amount": 10756.17
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 2.12,
+    "unit": "м³",
+    "tariff": 28.910377,
+    "amount": 61.29
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 1929.22,
+    "unit": "кВт·ч",
+    "tariff": 5.959263,
+    "amount": 11496.73
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 1.95,
+    "unit": "м³",
+    "tariff": 31.661538,
+    "amount": 61.74
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 1960.7,
+    "unit": "кВт·ч",
+    "tariff": 5.989193,
+    "amount": 11743.01
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 2.12,
+    "unit": "м³",
+    "tariff": 31.660377,
+    "amount": 67.12
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 1977.09,
+    "unit": "кВт·ч",
+    "tariff": 5.996819,
+    "amount": 11856.25
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 2.1,
+    "unit": "м³",
+    "tariff": 31.661905,
+    "amount": 66.49
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 5666.72,
+    "unit": "кВт·ч",
+    "tariff": 5.952892,
+    "amount": 33733.37
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 1.93,
+    "unit": "м³",
+    "tariff": 31.658031,
+    "amount": 61.1
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 7300.04,
+    "unit": "кВт·ч",
+    "tariff": 5.942846,
+    "amount": 43383.01
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 2.35,
+    "unit": "м³",
+    "tariff": 31.659574,
+    "amount": 74.4
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 11465.13,
+    "unit": "кВт·ч",
+    "tariff": 5.952929,
+    "amount": 68251.1
+  },
+  {
+    "branchId": "630099",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 2.28,
+    "unit": "м³",
+    "tariff": 31.657895,
+    "amount": 72.18
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 4889.72,
+    "unit": "кВт·ч",
+    "tariff": 5.444451,
+    "amount": 26621.84
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 0.39,
+    "unit": "м³",
+    "tariff": 28.897436,
+    "amount": 11.27
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 4322.95,
+    "unit": "кВт·ч",
+    "tariff": 5.427012,
+    "amount": 23460.7
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 0.4,
+    "unit": "м³",
+    "tariff": 28.9,
+    "amount": 11.56
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 3435.75,
+    "unit": "кВт·ч",
+    "tariff": 5.413295,
+    "amount": 18598.73
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 0.41,
+    "unit": "м³",
+    "tariff": 28.902439,
+    "amount": 11.85
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 1949.98,
+    "unit": "кВт·ч",
+    "tariff": 5.404322,
+    "amount": 10538.32
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 0.39,
+    "unit": "м³",
+    "tariff": 28.897436,
+    "amount": 11.27
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 1097.57,
+    "unit": "кВт·ч",
+    "tariff": 5.462713,
+    "amount": 5995.71
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 0.45,
+    "unit": "м³",
+    "tariff": 28.911111,
+    "amount": 13.01
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 715.54,
+    "unit": "кВт·ч",
+    "tariff": 5.450834,
+    "amount": 3900.29
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 0.41,
+    "unit": "м³",
+    "tariff": 28.902439,
+    "amount": 11.85
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 734.18,
+    "unit": "кВт·ч",
+    "tariff": 5.937767,
+    "amount": 4359.39
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 0.39,
+    "unit": "м³",
+    "tariff": 31.666667,
+    "amount": 12.35
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 761.89,
+    "unit": "кВт·ч",
+    "tariff": 5.936251,
+    "amount": 4522.77
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 0.38,
+    "unit": "м³",
+    "tariff": 31.657895,
+    "amount": 12.03
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 787.05,
+    "unit": "кВт·ч",
+    "tariff": 5.893476,
+    "amount": 4638.46
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 0.47,
+    "unit": "м³",
+    "tariff": 31.659574,
+    "amount": 14.88
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 2267.28,
+    "unit": "кВт·ч",
+    "tariff": 5.957367,
+    "amount": 13507.02
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 0.43,
+    "unit": "м³",
+    "tariff": 31.651163,
+    "amount": 13.61
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 2798.09,
+    "unit": "кВт·ч",
+    "tariff": 6.006915,
+    "amount": 16807.89
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 0.47,
+    "unit": "м³",
+    "tariff": 31.659574,
+    "amount": 14.88
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 4385.8,
+    "unit": "кВт·ч",
+    "tariff": 5.964957,
+    "amount": 26161.11
+  },
+  {
+    "branchId": "630511",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 0.46,
+    "unit": "м³",
+    "tariff": 31.652174,
+    "amount": 14.56
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 3915.28,
+    "unit": "кВт·ч",
+    "tariff": 5.483692,
+    "amount": 21470.19
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 0.41,
+    "unit": "м³",
+    "tariff": 28.902439,
+    "amount": 11.85
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 3312.19,
+    "unit": "кВт·ч",
+    "tariff": 5.401632,
+    "amount": 17891.23
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 0.46,
+    "unit": "м³",
+    "tariff": 28.913043,
+    "amount": 13.3
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 2769.82,
+    "unit": "кВт·ч",
+    "tariff": 5.494996,
+    "amount": 15220.15
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 0.4,
+    "unit": "м³",
+    "tariff": 28.9,
+    "amount": 11.56
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 1530.31,
+    "unit": "кВт·ч",
+    "tariff": 5.447034,
+    "amount": 8335.65
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 0.48,
+    "unit": "м³",
+    "tariff": 28.916667,
+    "amount": 13.88
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 861.15,
+    "unit": "кВт·ч",
+    "tariff": 5.402009,
+    "amount": 4651.94
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 0.39,
+    "unit": "м³",
+    "tariff": 28.897436,
+    "amount": 11.27
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 583.19,
+    "unit": "кВт·ч",
+    "tariff": 5.409884,
+    "amount": 3154.99
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 0.41,
+    "unit": "м³",
+    "tariff": 28.902439,
+    "amount": 11.85
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 585.89,
+    "unit": "кВт·ч",
+    "tariff": 5.990271,
+    "amount": 3509.64
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 0.46,
+    "unit": "м³",
+    "tariff": 31.652174,
+    "amount": 14.56
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 589.6,
+    "unit": "кВт·ч",
+    "tariff": 5.913569,
+    "amount": 3486.64
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 0.43,
+    "unit": "м³",
+    "tariff": 31.651163,
+    "amount": 13.61
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 644.22,
+    "unit": "кВт·ч",
+    "tariff": 5.958912,
+    "amount": 3838.85
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 0.43,
+    "unit": "м³",
+    "tariff": 31.651163,
+    "amount": 13.61
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 1709.65,
+    "unit": "кВт·ч",
+    "tariff": 6.034288,
+    "amount": 10316.52
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 0.46,
+    "unit": "м³",
+    "tariff": 31.652174,
+    "amount": 14.56
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 2205.96,
+    "unit": "кВт·ч",
+    "tariff": 5.976835,
+    "amount": 13184.66
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 0.43,
+    "unit": "м³",
+    "tariff": 31.651163,
+    "amount": 13.61
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 3406.75,
+    "unit": "кВт·ч",
+    "tariff": 5.937257,
+    "amount": 20226.75
+  },
+  {
+    "branchId": "630535",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 0.45,
+    "unit": "м³",
+    "tariff": 31.666667,
+    "amount": 14.25
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 386.26,
+    "unit": "кВт·ч",
+    "tariff": 5.960001,
+    "amount": 2302.11
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 1.37,
+    "unit": "м³",
+    "tariff": 28.912409,
+    "amount": 39.61
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 385.46,
+    "unit": "кВт·ч",
+    "tariff": 5.959996,
+    "amount": 2297.34
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 1.38,
+    "unit": "м³",
+    "tariff": 28.913043,
+    "amount": 39.9
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 368.55,
+    "unit": "кВт·ч",
+    "tariff": 5.960005,
+    "amount": 2196.56
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 1.21,
+    "unit": "м³",
+    "tariff": 28.909091,
+    "amount": 34.98
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 369.57,
+    "unit": "кВт·ч",
+    "tariff": 5.960008,
+    "amount": 2202.64
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 1.21,
+    "unit": "м³",
+    "tariff": 28.909091,
+    "amount": 34.98
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 389.11,
+    "unit": "кВт·ч",
+    "tariff": 5.960011,
+    "amount": 2319.1
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 1.44,
+    "unit": "м³",
+    "tariff": 28.909722,
+    "amount": 41.63
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 386.51,
+    "unit": "кВт·ч",
+    "tariff": 5.960001,
+    "amount": 2303.6
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 1.38,
+    "unit": "м³",
+    "tariff": 28.913043,
+    "amount": 39.9
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 397.12,
+    "unit": "кВт·ч",
+    "tariff": 6.529991,
+    "amount": 2593.19
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 1.42,
+    "unit": "м³",
+    "tariff": 31.661972,
+    "amount": 44.96
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 390.19,
+    "unit": "кВт·ч",
+    "tariff": 6.529998,
+    "amount": 2547.94
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 1.2,
+    "unit": "м³",
+    "tariff": 31.658333,
+    "amount": 37.99
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 364.33,
+    "unit": "кВт·ч",
+    "tariff": 6.529987,
+    "amount": 2379.07
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 1.35,
+    "unit": "м³",
+    "tariff": 31.659259,
+    "amount": 42.74
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 376.57,
+    "unit": "кВт·ч",
+    "tariff": 6.529994,
+    "amount": 2459.0
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 1.31,
+    "unit": "м³",
+    "tariff": 31.656489,
+    "amount": 41.47
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 390.13,
+    "unit": "кВт·ч",
+    "tariff": 6.530003,
+    "amount": 2547.55
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 1.27,
+    "unit": "м³",
+    "tariff": 31.661417,
+    "amount": 40.21
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 399.68,
+    "unit": "кВт·ч",
+    "tariff": 6.529999,
+    "amount": 2609.91
+  },
+  {
+    "branchId": "632201",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 1.38,
+    "unit": "м³",
+    "tariff": 31.65942,
+    "amount": 43.69
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 1613.0,
+    "unit": "кВт·ч",
+    "tariff": 5.96,
+    "amount": 9613.48
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-01",
+    "resource": "heat",
+    "quantity": 13.24,
+    "unit": "Гкал",
+    "tariff": 2566.120091,
+    "amount": 33975.43
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 3.45,
+    "unit": "м³",
+    "tariff": 28.910145,
+    "amount": 99.74
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 1665.9,
+    "unit": "кВт·ч",
+    "tariff": 5.959998,
+    "amount": 9928.76
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-02",
+    "resource": "heat",
+    "quantity": 11.246,
+    "unit": "Гкал",
+    "tariff": 2566.120398,
+    "amount": 28858.59
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 3.83,
+    "unit": "м³",
+    "tariff": 28.911227,
+    "amount": 110.73
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 1524.86,
+    "unit": "кВт·ч",
+    "tariff": 5.960003,
+    "amount": 9088.17
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-03",
+    "resource": "heat",
+    "quantity": 8.481,
+    "unit": "Гкал",
+    "tariff": 2566.119561,
+    "amount": 21763.26
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 3.4,
+    "unit": "м³",
+    "tariff": 28.908824,
+    "amount": 98.29
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 1604.96,
+    "unit": "кВт·ч",
+    "tariff": 5.959999,
+    "amount": 9565.56
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-04",
+    "resource": "heat",
+    "quantity": 3.716,
+    "unit": "Гкал",
+    "tariff": 2566.119483,
+    "amount": 9535.7
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 3.71,
+    "unit": "м³",
+    "tariff": 28.911051,
+    "amount": 107.26
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 1571.63,
+    "unit": "кВт·ч",
+    "tariff": 5.959997,
+    "amount": 9366.91
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-05",
+    "resource": "heat",
+    "quantity": 1.089,
+    "unit": "Гкал",
+    "tariff": 2566.115702,
+    "amount": 2794.5
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 3.73,
+    "unit": "м³",
+    "tariff": 28.908847,
+    "amount": 107.83
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 1602.77,
+    "unit": "кВт·ч",
+    "tariff": 5.96,
+    "amount": 9552.51
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-06",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 3.85,
+    "unit": "м³",
+    "tariff": 28.909091,
+    "amount": 111.3
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 1662.22,
+    "unit": "кВт·ч",
+    "tariff": 6.530002,
+    "amount": 10854.3
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-07",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 3.09,
+    "unit": "м³",
+    "tariff": 31.660194,
+    "amount": 97.83
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 1627.99,
+    "unit": "кВт·ч",
+    "tariff": 6.529997,
+    "amount": 10630.77
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-08",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 3.57,
+    "unit": "м³",
+    "tariff": 31.661064,
+    "amount": 113.03
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 1517.02,
+    "unit": "кВт·ч",
+    "tariff": 6.53,
+    "amount": 9906.14
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-09",
+    "resource": "heat",
+    "quantity": 0.097,
+    "unit": "Гкал",
+    "tariff": 2809.896907,
+    "amount": 272.56
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 3.06,
+    "unit": "м³",
+    "tariff": 31.660131,
+    "amount": 96.88
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 1655.04,
+    "unit": "кВт·ч",
+    "tariff": 6.529999,
+    "amount": 10807.41
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-10",
+    "resource": "heat",
+    "quantity": 4.527,
+    "unit": "Гкал",
+    "tariff": 2809.900596,
+    "amount": 12720.42
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 3.62,
+    "unit": "м³",
+    "tariff": 31.660221,
+    "amount": 114.61
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 1601.39,
+    "unit": "кВт·ч",
+    "tariff": 6.530002,
+    "amount": 10457.08
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-11",
+    "resource": "heat",
+    "quantity": 6.25,
+    "unit": "Гкал",
+    "tariff": 2809.9008,
+    "amount": 17561.88
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 3.86,
+    "unit": "м³",
+    "tariff": 31.660622,
+    "amount": 122.21
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 1540.43,
+    "unit": "кВт·ч",
+    "tariff": 6.530001,
+    "amount": 10059.01
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-12",
+    "resource": "heat",
+    "quantity": 11.236,
+    "unit": "Гкал",
+    "tariff": 2809.90032,
+    "amount": 31572.04
+  },
+  {
+    "branchId": "633209",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 3.46,
+    "unit": "м³",
+    "tariff": 31.65896,
+    "amount": 109.54
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 1535.31,
+    "unit": "кВт·ч",
+    "tariff": 3.554253,
+    "amount": 5456.88
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-01",
+    "resource": "heat",
+    "quantity": 11.602,
+    "unit": "Гкал",
+    "tariff": 2265.649888,
+    "amount": 26286.07
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 4.01,
+    "unit": "м³",
+    "tariff": 19.0399,
+    "amount": 76.35
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 1575.17,
+    "unit": "кВт·ч",
+    "tariff": 3.538139,
+    "amount": 5573.17
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-02",
+    "resource": "heat",
+    "quantity": 8.19,
+    "unit": "Гкал",
+    "tariff": 2265.649573,
+    "amount": 18555.67
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 3.74,
+    "unit": "м³",
+    "tariff": 19.040107,
+    "amount": 71.21
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 1531.87,
+    "unit": "кВт·ч",
+    "tariff": 3.537428,
+    "amount": 5418.88
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-03",
+    "resource": "heat",
+    "quantity": 6.521,
+    "unit": "Гкал",
+    "tariff": 2265.64944,
+    "amount": 14774.3
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 4.3,
+    "unit": "м³",
+    "tariff": 19.039535,
+    "amount": 81.87
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 1575.92,
+    "unit": "кВт·ч",
+    "tariff": 3.53773,
+    "amount": 5575.18
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-04",
+    "resource": "heat",
+    "quantity": 3.845,
+    "unit": "Гкал",
+    "tariff": 2265.648895,
+    "amount": 8711.42
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 3.43,
+    "unit": "м³",
+    "tariff": 19.040816,
+    "amount": 65.31
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 1608.0,
+    "unit": "кВт·ч",
+    "tariff": 3.567861,
+    "amount": 5737.12
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-05",
+    "resource": "heat",
+    "quantity": 0.617,
+    "unit": "Гкал",
+    "tariff": 2265.656402,
+    "amount": 1397.91
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 3.55,
+    "unit": "м³",
+    "tariff": 19.039437,
+    "amount": 67.59
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 1568.72,
+    "unit": "кВт·ч",
+    "tariff": 3.541652,
+    "amount": 5555.86
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-06",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 3.83,
+    "unit": "м³",
+    "tariff": 19.039164,
+    "amount": 72.92
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 1558.42,
+    "unit": "кВт·ч",
+    "tariff": 3.93537,
+    "amount": 6132.96
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-07",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 3.75,
+    "unit": "м³",
+    "tariff": 20.850667,
+    "amount": 78.19
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 1572.62,
+    "unit": "кВт·ч",
+    "tariff": 3.907829,
+    "amount": 6145.53
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-08",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 3.82,
+    "unit": "м³",
+    "tariff": 20.850785,
+    "amount": 79.65
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 1583.22,
+    "unit": "кВт·ч",
+    "tariff": 3.878886,
+    "amount": 6141.13
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-09",
+    "resource": "heat",
+    "quantity": 0.239,
+    "unit": "Гкал",
+    "tariff": 2480.878661,
+    "amount": 592.93
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 3.47,
+    "unit": "м³",
+    "tariff": 20.850144,
+    "amount": 72.35
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 1502.24,
+    "unit": "кВт·ч",
+    "tariff": 3.900302,
+    "amount": 5859.19
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-10",
+    "resource": "heat",
+    "quantity": 4.124,
+    "unit": "Гкал",
+    "tariff": 2480.889913,
+    "amount": 10231.19
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 3.53,
+    "unit": "м³",
+    "tariff": 20.849858,
+    "amount": 73.6
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 1607.04,
+    "unit": "кВт·ч",
+    "tariff": 3.902168,
+    "amount": 6270.94
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-11",
+    "resource": "heat",
+    "quantity": 6.342,
+    "unit": "Гкал",
+    "tariff": 2480.889309,
+    "amount": 15733.8
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 3.75,
+    "unit": "м³",
+    "tariff": 20.850667,
+    "amount": 78.19
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 1532.86,
+    "unit": "кВт·ч",
+    "tariff": 3.911016,
+    "amount": 5995.04
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-12",
+    "resource": "heat",
+    "quantity": 9.82,
+    "unit": "Гкал",
+    "tariff": 2480.89002,
+    "amount": 24362.34
+  },
+  {
+    "branchId": "664023",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 3.7,
+    "unit": "м³",
+    "tariff": 20.851351,
+    "amount": 77.15
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 1482.51,
+    "unit": "кВт·ч",
+    "tariff": 3.542931,
+    "amount": 5252.43
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-01",
+    "resource": "heat",
+    "quantity": 8.256,
+    "unit": "Гкал",
+    "tariff": 2265.650436,
+    "amount": 18705.21
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 3.71,
+    "unit": "м³",
+    "tariff": 19.040431,
+    "amount": 70.64
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 1522.85,
+    "unit": "кВт·ч",
+    "tariff": 3.582224,
+    "amount": 5455.19
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-02",
+    "resource": "heat",
+    "quantity": 6.022,
+    "unit": "Гкал",
+    "tariff": 2265.649286,
+    "amount": 13643.74
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 3.42,
+    "unit": "м³",
+    "tariff": 19.040936,
+    "amount": 65.12
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 1561.65,
+    "unit": "кВт·ч",
+    "tariff": 3.543348,
+    "amount": 5533.47
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-03",
+    "resource": "heat",
+    "quantity": 4.642,
+    "unit": "Гкал",
+    "tariff": 2265.650582,
+    "amount": 10517.15
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 3.05,
+    "unit": "м³",
+    "tariff": 19.039344,
+    "amount": 58.07
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 1495.77,
+    "unit": "кВт·ч",
+    "tariff": 3.540538,
+    "amount": 5295.83
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-04",
+    "resource": "heat",
+    "quantity": 2.785,
+    "unit": "Гкал",
+    "tariff": 2265.651706,
+    "amount": 6309.84
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 3.57,
+    "unit": "м³",
+    "tariff": 19.039216,
+    "amount": 67.97
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 1533.21,
+    "unit": "кВт·ч",
+    "tariff": 3.536267,
+    "amount": 5421.84
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-05",
+    "resource": "heat",
+    "quantity": 0.416,
+    "unit": "Гкал",
+    "tariff": 2265.649038,
+    "amount": 942.51
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 3.26,
+    "unit": "м³",
+    "tariff": 19.039877,
+    "amount": 62.07
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 1577.67,
+    "unit": "кВт·ч",
+    "tariff": 3.560054,
+    "amount": 5616.59
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-06",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 3.75,
+    "unit": "м³",
+    "tariff": 19.04,
+    "amount": 71.4
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 1576.13,
+    "unit": "кВт·ч",
+    "tariff": 3.92099,
+    "amount": 6179.99
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-07",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 3.06,
+    "unit": "м³",
+    "tariff": 20.849673,
+    "amount": 63.8
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 1484.86,
+    "unit": "кВт·ч",
+    "tariff": 3.895364,
+    "amount": 5784.07
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-08",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 3.57,
+    "unit": "м³",
+    "tariff": 20.848739,
+    "amount": 74.43
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 1585.92,
+    "unit": "кВт·ч",
+    "tariff": 3.879672,
+    "amount": 6152.85
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-09",
+    "resource": "heat",
+    "quantity": 0.174,
+    "unit": "Гкал",
+    "tariff": 2480.862069,
+    "amount": 431.67
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 3.25,
+    "unit": "м³",
+    "tariff": 20.849231,
+    "amount": 67.76
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 1477.2,
+    "unit": "кВт·ч",
+    "tariff": 3.882541,
+    "amount": 5735.29
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-10",
+    "resource": "heat",
+    "quantity": 2.883,
+    "unit": "Гкал",
+    "tariff": 2480.891433,
+    "amount": 7152.41
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 3.7,
+    "unit": "м³",
+    "tariff": 20.851351,
+    "amount": 77.15
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 1588.26,
+    "unit": "кВт·ч",
+    "tariff": 3.887166,
+    "amount": 6173.83
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-11",
+    "resource": "heat",
+    "quantity": 4.648,
+    "unit": "Гкал",
+    "tariff": 2480.890706,
+    "amount": 11531.18
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 3.39,
+    "unit": "м³",
+    "tariff": 20.849558,
+    "amount": 70.68
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 1508.25,
+    "unit": "кВт·ч",
+    "tariff": 3.892829,
+    "amount": 5871.36
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-12",
+    "resource": "heat",
+    "quantity": 6.446,
+    "unit": "Гкал",
+    "tariff": 2480.890475,
+    "amount": 15991.82
+  },
+  {
+    "branchId": "664039",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 3.36,
+    "unit": "м³",
+    "tariff": 20.85119,
+    "amount": 70.06
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 5274.68,
+    "unit": "кВт·ч",
+    "tariff": 3.117495,
+    "amount": 16443.79
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 0.48,
+    "unit": "м³",
+    "tariff": 19.041667,
+    "amount": 9.14
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 4588.63,
+    "unit": "кВт·ч",
+    "tariff": 3.109146,
+    "amount": 14266.72
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 0.39,
+    "unit": "м³",
+    "tariff": 19.051282,
+    "amount": 7.43
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 3769.73,
+    "unit": "кВт·ч",
+    "tariff": 3.115122,
+    "amount": 11743.17
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 0.47,
+    "unit": "м³",
+    "tariff": 19.042553,
+    "amount": 8.95
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 2457.28,
+    "unit": "кВт·ч",
+    "tariff": 3.137664,
+    "amount": 7710.12
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 0.38,
+    "unit": "м³",
+    "tariff": 19.052632,
+    "amount": 7.24
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 1022.33,
+    "unit": "кВт·ч",
+    "tariff": 3.130222,
+    "amount": 3200.12
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 0.42,
+    "unit": "м³",
+    "tariff": 19.047619,
+    "amount": 8.0
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 744.3,
+    "unit": "кВт·ч",
+    "tariff": 3.122034,
+    "amount": 2323.73
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 0.45,
+    "unit": "м³",
+    "tariff": 19.044444,
+    "amount": 8.57
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 761.0,
+    "unit": "кВт·ч",
+    "tariff": 3.393035,
+    "amount": 2582.1
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 0.43,
+    "unit": "м³",
+    "tariff": 20.860465,
+    "amount": 8.97
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 748.98,
+    "unit": "кВт·ч",
+    "tariff": 3.45104,
+    "amount": 2584.76
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 0.42,
+    "unit": "м³",
+    "tariff": 20.857143,
+    "amount": 8.76
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 844.46,
+    "unit": "кВт·ч",
+    "tariff": 3.430014,
+    "amount": 2896.51
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 0.42,
+    "unit": "м³",
+    "tariff": 20.857143,
+    "amount": 8.76
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 2582.24,
+    "unit": "кВт·ч",
+    "tariff": 3.432462,
+    "amount": 8863.44
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 0.44,
+    "unit": "м³",
+    "tariff": 20.840909,
+    "amount": 9.17
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 3370.6,
+    "unit": "кВт·ч",
+    "tariff": 3.408613,
+    "amount": 11489.07
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 0.39,
+    "unit": "м³",
+    "tariff": 20.846154,
+    "amount": 8.13
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 4733.3,
+    "unit": "кВт·ч",
+    "tariff": 3.411199,
+    "amount": 16146.23
+  },
+  {
+    "branchId": "664512",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 0.41,
+    "unit": "м³",
+    "tariff": 20.853659,
+    "amount": 8.55
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 754.91,
+    "unit": "кВт·ч",
+    "tariff": 4.089997,
+    "amount": 3087.58
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 0.4,
+    "unit": "м³",
+    "tariff": 19.05,
+    "amount": 7.62
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 758.82,
+    "unit": "кВт·ч",
+    "tariff": 4.089995,
+    "amount": 3103.57
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 0.48,
+    "unit": "м³",
+    "tariff": 19.041667,
+    "amount": 9.14
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 729.35,
+    "unit": "кВт·ч",
+    "tariff": 4.089998,
+    "amount": 2983.04
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 0.4,
+    "unit": "м³",
+    "tariff": 19.05,
+    "amount": 7.62
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 782.43,
+    "unit": "кВт·ч",
+    "tariff": 4.090002,
+    "amount": 3200.14
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 0.48,
+    "unit": "м³",
+    "tariff": 19.041667,
+    "amount": 9.14
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 761.39,
+    "unit": "кВт·ч",
+    "tariff": 4.090006,
+    "amount": 3114.09
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 0.43,
+    "unit": "м³",
+    "tariff": 19.046512,
+    "amount": 8.19
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 764.15,
+    "unit": "кВт·ч",
+    "tariff": 4.089995,
+    "amount": 3125.37
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 0.41,
+    "unit": "м³",
+    "tariff": 19.04878,
+    "amount": 7.81
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 777.78,
+    "unit": "кВт·ч",
+    "tariff": 4.479994,
+    "amount": 3484.45
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 0.39,
+    "unit": "м³",
+    "tariff": 20.846154,
+    "amount": 8.13
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 729.4,
+    "unit": "кВт·ч",
+    "tariff": 4.479997,
+    "amount": 3267.71
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 0.4,
+    "unit": "м³",
+    "tariff": 20.85,
+    "amount": 8.34
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 757.72,
+    "unit": "кВт·ч",
+    "tariff": 4.480006,
+    "amount": 3394.59
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 0.48,
+    "unit": "м³",
+    "tariff": 20.854167,
+    "amount": 10.01
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 785.39,
+    "unit": "кВт·ч",
+    "tariff": 4.480004,
+    "amount": 3518.55
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 0.41,
+    "unit": "м³",
+    "tariff": 20.853659,
+    "amount": 8.55
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 782.6,
+    "unit": "кВт·ч",
+    "tariff": 4.480003,
+    "amount": 3506.05
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 0.44,
+    "unit": "м³",
+    "tariff": 20.840909,
+    "amount": 9.17
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 758.87,
+    "unit": "кВт·ч",
+    "tariff": 4.480003,
+    "amount": 3399.74
+  },
+  {
+    "branchId": "664514",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 0.44,
+    "unit": "м³",
+    "tariff": 20.840909,
+    "amount": 9.17
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 16074.33,
+    "unit": "кВт·ч",
+    "tariff": 3.166632,
+    "amount": 50901.48
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 4.93,
+    "unit": "м³",
+    "tariff": 19.040568,
+    "amount": 93.87
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 12755.17,
+    "unit": "кВт·ч",
+    "tariff": 3.125845,
+    "amount": 39870.68
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 4.76,
+    "unit": "м³",
+    "tariff": 19.039916,
+    "amount": 90.63
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 11061.43,
+    "unit": "кВт·ч",
+    "tariff": 3.138351,
+    "amount": 34714.65
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 4.57,
+    "unit": "м³",
+    "tariff": 19.039387,
+    "amount": 87.01
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 7252.2,
+    "unit": "кВт·ч",
+    "tariff": 3.105498,
+    "amount": 22521.69
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 5.26,
+    "unit": "м³",
+    "tariff": 19.039924,
+    "amount": 100.15
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 2920.82,
+    "unit": "кВт·ч",
+    "tariff": 4.692542,
+    "amount": 13706.07
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 4.79,
+    "unit": "м³",
+    "tariff": 19.039666,
+    "amount": 91.2
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 2269.97,
+    "unit": "кВт·ч",
+    "tariff": 4.654352,
+    "amount": 10565.24
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 5.07,
+    "unit": "м³",
+    "tariff": 19.039448,
+    "amount": 96.53
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 2215.5,
+    "unit": "кВт·ч",
+    "tariff": 5.17977,
+    "amount": 11475.78
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 4.74,
+    "unit": "м³",
+    "tariff": 20.850211,
+    "amount": 98.83
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 2296.98,
+    "unit": "кВт·ч",
+    "tariff": 5.16045,
+    "amount": 11853.45
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 4.18,
+    "unit": "м³",
+    "tariff": 20.849282,
+    "amount": 87.15
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 2607.56,
+    "unit": "кВт·ч",
+    "tariff": 5.126129,
+    "amount": 13366.69
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 5.17,
+    "unit": "м³",
+    "tariff": 20.84913,
+    "amount": 107.79
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 7573.65,
+    "unit": "кВт·ч",
+    "tariff": 5.122432,
+    "amount": 38795.51
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 4.21,
+    "unit": "м³",
+    "tariff": 20.850356,
+    "amount": 87.78
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 9765.75,
+    "unit": "кВт·ч",
+    "tariff": 5.157944,
+    "amount": 50371.19
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 4.6,
+    "unit": "м³",
+    "tariff": 20.85,
+    "amount": 95.91
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 14138.37,
+    "unit": "кВт·ч",
+    "tariff": 5.11627,
+    "amount": 72335.72
+  },
+  {
+    "branchId": "665729",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 4.59,
+    "unit": "м³",
+    "tariff": 20.849673,
+    "amount": 95.7
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 4072.14,
+    "unit": "кВт·ч",
+    "tariff": 3.142908,
+    "amount": 12798.36
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 0.39,
+    "unit": "м³",
+    "tariff": 19.051282,
+    "amount": 7.43
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 3447.72,
+    "unit": "кВт·ч",
+    "tariff": 3.109327,
+    "amount": 10720.09
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 0.42,
+    "unit": "м³",
+    "tariff": 19.047619,
+    "amount": 8.0
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 2804.78,
+    "unit": "кВт·ч",
+    "tariff": 3.094435,
+    "amount": 8679.21
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 0.43,
+    "unit": "м³",
+    "tariff": 19.046512,
+    "amount": 8.19
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 1826.08,
+    "unit": "кВт·ч",
+    "tariff": 3.082565,
+    "amount": 5629.01
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 0.41,
+    "unit": "м³",
+    "tariff": 19.04878,
+    "amount": 7.81
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 778.07,
+    "unit": "кВт·ч",
+    "tariff": 3.080687,
+    "amount": 2396.99
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 0.39,
+    "unit": "м³",
+    "tariff": 19.051282,
+    "amount": 7.43
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 572.65,
+    "unit": "кВт·ч",
+    "tariff": 3.147402,
+    "amount": 1802.36
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 0.47,
+    "unit": "м³",
+    "tariff": 19.042553,
+    "amount": 8.95
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 572.87,
+    "unit": "кВт·ч",
+    "tariff": 3.403076,
+    "amount": 1949.52
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 0.41,
+    "unit": "м³",
+    "tariff": 20.853659,
+    "amount": 8.55
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 560.79,
+    "unit": "кВт·ч",
+    "tariff": 3.454787,
+    "amount": 1937.41
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 0.48,
+    "unit": "м³",
+    "tariff": 20.854167,
+    "amount": 10.01
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 666.0,
+    "unit": "кВт·ч",
+    "tariff": 3.440571,
+    "amount": 2291.42
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 0.41,
+    "unit": "м³",
+    "tariff": 20.853659,
+    "amount": 8.55
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 1874.83,
+    "unit": "кВт·ч",
+    "tariff": 3.440813,
+    "amount": 6450.94
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 0.42,
+    "unit": "м³",
+    "tariff": 20.857143,
+    "amount": 8.76
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 2608.68,
+    "unit": "кВт·ч",
+    "tariff": 3.392758,
+    "amount": 8850.62
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 0.46,
+    "unit": "м³",
+    "tariff": 20.847826,
+    "amount": 9.59
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 3566.5,
+    "unit": "кВт·ч",
+    "tariff": 3.419947,
+    "amount": 12197.24
+  },
+  {
+    "branchId": "665761",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 0.43,
+    "unit": "м³",
+    "tariff": 20.860465,
+    "amount": 8.97
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 15929.12,
+    "unit": "кВт·ч",
+    "tariff": 8.565679,
+    "amount": 136443.73
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 4.85,
+    "unit": "м³",
+    "tariff": 106.350515,
+    "amount": 515.8
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 12926.86,
+    "unit": "кВт·ч",
+    "tariff": 8.624371,
+    "amount": 111486.04
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 5.13,
+    "unit": "м³",
+    "tariff": 106.350877,
+    "amount": 545.58
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 11091.66,
+    "unit": "кВт·ч",
+    "tariff": 8.622177,
+    "amount": 95634.26
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 4.93,
+    "unit": "м³",
+    "tariff": 106.350913,
+    "amount": 524.31
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 7423.01,
+    "unit": "кВт·ч",
+    "tariff": 8.538167,
+    "amount": 63378.9
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 4.49,
+    "unit": "м³",
+    "tariff": 106.349666,
+    "amount": 477.51
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 3606.13,
+    "unit": "кВт·ч",
+    "tariff": 8.623228,
+    "amount": 31096.48
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 4.17,
+    "unit": "м³",
+    "tariff": 106.35012,
+    "amount": 443.48
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 1484.03,
+    "unit": "кВт·ч",
+    "tariff": 8.63965,
+    "amount": 12821.5
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 4.28,
+    "unit": "м³",
+    "tariff": 106.350467,
+    "amount": 455.18
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 1389.01,
+    "unit": "кВт·ч",
+    "tariff": 9.432229,
+    "amount": 13101.46
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 4.31,
+    "unit": "м³",
+    "tariff": 116.450116,
+    "amount": 501.9
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 1472.51,
+    "unit": "кВт·ч",
+    "tariff": 9.504737,
+    "amount": 13995.82
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 4.46,
+    "unit": "м³",
+    "tariff": 116.450673,
+    "amount": 519.37
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 4309.82,
+    "unit": "кВт·ч",
+    "tariff": 9.483494,
+    "amount": 40872.15
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 4.58,
+    "unit": "м³",
+    "tariff": 116.449782,
+    "amount": 533.34
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 8129.2,
+    "unit": "кВт·ч",
+    "tariff": 9.380822,
+    "amount": 76258.58
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 4.62,
+    "unit": "м³",
+    "tariff": 116.450216,
+    "amount": 538.0
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 12617.6,
+    "unit": "кВт·ч",
+    "tariff": 9.460379,
+    "amount": 119367.28
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 4.21,
+    "unit": "м³",
+    "tariff": 116.448931,
+    "amount": 490.25
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 16184.46,
+    "unit": "кВт·ч",
+    "tariff": 9.508841,
+    "amount": 153895.46
+  },
+  {
+    "branchId": "677000",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 4.22,
+    "unit": "м³",
+    "tariff": 116.450237,
+    "amount": 491.42
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 649.39,
+    "unit": "кВт·ч",
+    "tariff": 9.970003,
+    "amount": 6474.42
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 0.83,
+    "unit": "м³",
+    "tariff": 106.349398,
+    "amount": 88.27
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 645.2,
+    "unit": "кВт·ч",
+    "tariff": 9.969994,
+    "amount": 6432.64
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 0.92,
+    "unit": "м³",
+    "tariff": 106.347826,
+    "amount": 97.84
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 644.28,
+    "unit": "кВт·ч",
+    "tariff": 9.969998,
+    "amount": 6423.47
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 0.79,
+    "unit": "м³",
+    "tariff": 106.35443,
+    "amount": 84.02
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 631.55,
+    "unit": "кВт·ч",
+    "tariff": 9.969994,
+    "amount": 6296.55
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 0.76,
+    "unit": "м³",
+    "tariff": 106.355263,
+    "amount": 80.83
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 630.97,
+    "unit": "кВт·ч",
+    "tariff": 9.969999,
+    "amount": 6290.77
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 0.96,
+    "unit": "м³",
+    "tariff": 106.354167,
+    "amount": 102.1
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 636.07,
+    "unit": "кВт·ч",
+    "tariff": 9.970003,
+    "amount": 6341.62
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 0.77,
+    "unit": "м³",
+    "tariff": 106.350649,
+    "amount": 81.89
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 659.72,
+    "unit": "кВт·ч",
+    "tariff": 10.919996,
+    "amount": 7204.14
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 0.95,
+    "unit": "м³",
+    "tariff": 116.452632,
+    "amount": 110.63
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 646.26,
+    "unit": "кВт·ч",
+    "tariff": 10.920001,
+    "amount": 7057.16
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 0.89,
+    "unit": "м³",
+    "tariff": 116.449438,
+    "amount": 103.64
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 618.83,
+    "unit": "кВт·ч",
+    "tariff": 10.919994,
+    "amount": 6757.62
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 0.91,
+    "unit": "м³",
+    "tariff": 116.450549,
+    "amount": 105.97
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 636.9,
+    "unit": "кВт·ч",
+    "tariff": 10.920003,
+    "amount": 6954.95
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 0.8,
+    "unit": "м³",
+    "tariff": 116.45,
+    "amount": 93.16
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 634.98,
+    "unit": "кВт·ч",
+    "tariff": 10.919997,
+    "amount": 6933.98
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 0.93,
+    "unit": "м³",
+    "tariff": 116.451613,
+    "amount": 108.3
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 657.27,
+    "unit": "кВт·ч",
+    "tariff": 10.920002,
+    "amount": 7177.39
+  },
+  {
+    "branchId": "678070",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 0.81,
+    "unit": "м³",
+    "tariff": 116.444444,
+    "amount": 94.32
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 1706.74,
+    "unit": "кВт·ч",
+    "tariff": 8.531188,
+    "amount": 14560.52
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-01",
+    "resource": "heat",
+    "quantity": 16.098,
+    "unit": "Гкал",
+    "tariff": 2854.470121,
+    "amount": 45951.26
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 3.01,
+    "unit": "м³",
+    "tariff": 106.348837,
+    "amount": 320.11
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 1738.78,
+    "unit": "кВт·ч",
+    "tariff": 8.643877,
+    "amount": 15029.8
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-02",
+    "resource": "heat",
+    "quantity": 13.041,
+    "unit": "Гкал",
+    "tariff": 2854.469749,
+    "amount": 37225.14
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 3.1,
+    "unit": "м³",
+    "tariff": 106.351613,
+    "amount": 329.69
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 1685.41,
+    "unit": "кВт·ч",
+    "tariff": 8.657092,
+    "amount": 14590.75
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-03",
+    "resource": "heat",
+    "quantity": 10.125,
+    "unit": "Гкал",
+    "tariff": 2854.470123,
+    "amount": 28901.51
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 2.99,
+    "unit": "м³",
+    "tariff": 106.351171,
+    "amount": 317.99
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 1744.74,
+    "unit": "кВт·ч",
+    "tariff": 8.569449,
+    "amount": 14951.46
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-04",
+    "resource": "heat",
+    "quantity": 6.565,
+    "unit": "Гкал",
+    "tariff": 2854.470678,
+    "amount": 18739.6
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 3.27,
+    "unit": "м³",
+    "tariff": 106.348624,
+    "amount": 347.76
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 1680.79,
+    "unit": "кВт·ч",
+    "tariff": 8.65991,
+    "amount": 14555.49
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-05",
+    "resource": "heat",
+    "quantity": 2.246,
+    "unit": "Гкал",
+    "tariff": 2854.470169,
+    "amount": 6411.14
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 3.18,
+    "unit": "м³",
+    "tariff": 106.349057,
+    "amount": 338.19
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 1650.95,
+    "unit": "кВт·ч",
+    "tariff": 8.551228,
+    "amount": 14117.65
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-06",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 3.16,
+    "unit": "м³",
+    "tariff": 106.351266,
+    "amount": 336.07
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 1713.38,
+    "unit": "кВт·ч",
+    "tariff": 9.398341,
+    "amount": 16102.93
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-07",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 3.03,
+    "unit": "м³",
+    "tariff": 116.448845,
+    "amount": 352.84
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 1710.71,
+    "unit": "кВт·ч",
+    "tariff": 9.485991,
+    "amount": 16227.78
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-08",
+    "resource": "heat",
+    "quantity": 0.0,
+    "unit": "Гкал",
+    "tariff": 0.0,
+    "amount": 0.0
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 3.06,
+    "unit": "м³",
+    "tariff": 116.45098,
+    "amount": 356.34
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 1704.57,
+    "unit": "кВт·ч",
+    "tariff": 9.513737,
+    "amount": 16216.83
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-09",
+    "resource": "heat",
+    "quantity": 3.145,
+    "unit": "Гкал",
+    "tariff": 3125.6407,
+    "amount": 9830.14
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 3.38,
+    "unit": "м³",
+    "tariff": 116.449704,
+    "amount": 393.6
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 1716.3,
+    "unit": "кВт·ч",
+    "tariff": 9.408588,
+    "amount": 16147.96
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-10",
+    "resource": "heat",
+    "quantity": 7.305,
+    "unit": "Гкал",
+    "tariff": 3125.639973,
+    "amount": 22832.8
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 3.0,
+    "unit": "м³",
+    "tariff": 116.45,
+    "amount": 349.35
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 1660.94,
+    "unit": "кВт·ч",
+    "tariff": 9.389262,
+    "amount": 15595.0
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-11",
+    "resource": "heat",
+    "quantity": 12.013,
+    "unit": "Гкал",
+    "tariff": 3125.639724,
+    "amount": 37548.31
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 2.92,
+    "unit": "м³",
+    "tariff": 116.44863,
+    "amount": 340.03
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 1680.05,
+    "unit": "кВт·ч",
+    "tariff": 9.428374,
+    "amount": 15840.14
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-12",
+    "resource": "heat",
+    "quantity": 16.909,
+    "unit": "Гкал",
+    "tariff": 3125.640192,
+    "amount": 52851.45
+  },
+  {
+    "branchId": "678170",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 3.35,
+    "unit": "м³",
+    "tariff": 116.450746,
+    "amount": 390.11
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 387.02,
+    "unit": "кВт·ч",
+    "tariff": 9.970002,
+    "amount": 3858.59
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 0.82,
+    "unit": "м³",
+    "tariff": 106.353659,
+    "amount": 87.21
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 391.24,
+    "unit": "кВт·ч",
+    "tariff": 9.969993,
+    "amount": 3900.66
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 0.76,
+    "unit": "м³",
+    "tariff": 106.355263,
+    "amount": 80.83
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 360.51,
+    "unit": "кВт·ч",
+    "tariff": 9.969987,
+    "amount": 3594.28
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 0.82,
+    "unit": "м³",
+    "tariff": 106.353659,
+    "amount": 87.21
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 393.93,
+    "unit": "кВт·ч",
+    "tariff": 9.969995,
+    "amount": 3927.48
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 0.88,
+    "unit": "м³",
+    "tariff": 106.352273,
+    "amount": 93.59
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 374.9,
+    "unit": "кВт·ч",
+    "tariff": 9.969992,
+    "amount": 3737.75
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 0.95,
+    "unit": "м³",
+    "tariff": 106.347368,
+    "amount": 101.03
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 390.76,
+    "unit": "кВт·ч",
+    "tariff": 9.970007,
+    "amount": 3895.88
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 0.83,
+    "unit": "м³",
+    "tariff": 106.349398,
+    "amount": 88.27
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 394.4,
+    "unit": "кВт·ч",
+    "tariff": 10.920005,
+    "amount": 4306.85
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 0.85,
+    "unit": "м³",
+    "tariff": 116.447059,
+    "amount": 98.98
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 360.47,
+    "unit": "кВт·ч",
+    "tariff": 10.919993,
+    "amount": 3936.33
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 0.89,
+    "unit": "м³",
+    "tariff": 116.449438,
+    "amount": 103.64
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 390.71,
+    "unit": "кВт·ч",
+    "tariff": 10.919992,
+    "amount": 4266.55
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 0.87,
+    "unit": "м³",
+    "tariff": 116.448276,
+    "amount": 101.31
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 388.88,
+    "unit": "кВт·ч",
+    "tariff": 10.920001,
+    "amount": 4246.57
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 0.94,
+    "unit": "м³",
+    "tariff": 116.446809,
+    "amount": 109.46
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 366.14,
+    "unit": "кВт·ч",
+    "tariff": 10.920003,
+    "amount": 3998.25
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 0.78,
+    "unit": "м³",
+    "tariff": 116.448718,
+    "amount": 90.83
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 387.41,
+    "unit": "кВт·ч",
+    "tariff": 10.920007,
+    "amount": 4230.52
+  },
+  {
+    "branchId": "678380",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 0.86,
+    "unit": "м³",
+    "tariff": 116.453488,
+    "amount": 100.15
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 6819.87,
+    "unit": "кВт·ч",
+    "tariff": 9.969999,
+    "amount": 67994.1
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 1.44,
+    "unit": "м³",
+    "tariff": 106.347222,
+    "amount": 153.14
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 6029.67,
+    "unit": "кВт·ч",
+    "tariff": 9.97,
+    "amount": 60115.81
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 1.18,
+    "unit": "м³",
+    "tariff": 106.347458,
+    "amount": 125.49
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 4569.08,
+    "unit": "кВт·ч",
+    "tariff": 9.970001,
+    "amount": 45553.73
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 1.34,
+    "unit": "м³",
+    "tariff": 106.350746,
+    "amount": 142.51
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 3117.04,
+    "unit": "кВт·ч",
+    "tariff": 9.97,
+    "amount": 31076.89
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 1.41,
+    "unit": "м³",
+    "tariff": 106.347518,
+    "amount": 149.95
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 1701.3,
+    "unit": "кВт·ч",
+    "tariff": 9.969999,
+    "amount": 16961.96
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 1.28,
+    "unit": "м³",
+    "tariff": 106.351562,
+    "amount": 136.13
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 743.28,
+    "unit": "кВт·ч",
+    "tariff": 9.969998,
+    "amount": 7410.5
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 1.34,
+    "unit": "м³",
+    "tariff": 106.350746,
+    "amount": 142.51
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 743.83,
+    "unit": "кВт·ч",
+    "tariff": 10.919995,
+    "amount": 8122.62
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 1.37,
+    "unit": "м³",
+    "tariff": 116.452555,
+    "amount": 159.54
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 733.7,
+    "unit": "кВт·ч",
+    "tariff": 10.919995,
+    "amount": 8012.0
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 1.22,
+    "unit": "м³",
+    "tariff": 116.45082,
+    "amount": 142.07
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 1918.07,
+    "unit": "кВт·ч",
+    "tariff": 10.919998,
+    "amount": 20945.32
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 1.22,
+    "unit": "м³",
+    "tariff": 116.45082,
+    "amount": 142.07
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 3702.31,
+    "unit": "кВт·ч",
+    "tariff": 10.920001,
+    "amount": 40429.23
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 1.15,
+    "unit": "м³",
+    "tariff": 116.452174,
+    "amount": 133.92
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 5704.8,
+    "unit": "кВт·ч",
+    "tariff": 10.920001,
+    "amount": 62296.42
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 1.38,
+    "unit": "м³",
+    "tariff": 116.449275,
+    "amount": 160.7
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 6896.74,
+    "unit": "кВт·ч",
+    "tariff": 10.92,
+    "amount": 75312.4
+  },
+  {
+    "branchId": "678733",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 1.34,
+    "unit": "м³",
+    "tariff": 116.447761,
+    "amount": 156.04
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-01",
+    "resource": "electricity",
+    "quantity": 12694.5,
+    "unit": "кВт·ч",
+    "tariff": 7.493017,
+    "amount": 95120.11
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-01",
+    "resource": "water",
+    "quantity": 2.06,
+    "unit": "м³",
+    "tariff": 106.349515,
+    "amount": 219.08
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-02",
+    "resource": "electricity",
+    "quantity": 10705.47,
+    "unit": "кВт·ч",
+    "tariff": 7.493002,
+    "amount": 80216.11
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-02",
+    "resource": "water",
+    "quantity": 2.1,
+    "unit": "м³",
+    "tariff": 106.352381,
+    "amount": 223.34
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-03",
+    "resource": "electricity",
+    "quantity": 8682.45,
+    "unit": "кВт·ч",
+    "tariff": 7.530437,
+    "amount": 65382.64
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-03",
+    "resource": "water",
+    "quantity": 2.21,
+    "unit": "м³",
+    "tariff": 106.348416,
+    "amount": 235.03
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-04",
+    "resource": "electricity",
+    "quantity": 5805.19,
+    "unit": "кВт·ч",
+    "tariff": 7.567441,
+    "amount": 43930.43
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-04",
+    "resource": "water",
+    "quantity": 2.33,
+    "unit": "м³",
+    "tariff": 106.351931,
+    "amount": 247.8
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-05",
+    "resource": "electricity",
+    "quantity": 2902.07,
+    "unit": "кВт·ч",
+    "tariff": 7.469916,
+    "amount": 21678.22
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-05",
+    "resource": "water",
+    "quantity": 2.2,
+    "unit": "м³",
+    "tariff": 106.35,
+    "amount": 233.97
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-06",
+    "resource": "electricity",
+    "quantity": 1416.35,
+    "unit": "кВт·ч",
+    "tariff": 7.558358,
+    "amount": 10705.28
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-06",
+    "resource": "water",
+    "quantity": 2.16,
+    "unit": "м³",
+    "tariff": 106.351852,
+    "amount": 229.72
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-07",
+    "resource": "electricity",
+    "quantity": 1348.89,
+    "unit": "кВт·ч",
+    "tariff": 8.248842,
+    "amount": 11126.78
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-07",
+    "resource": "water",
+    "quantity": 2.16,
+    "unit": "м³",
+    "tariff": 116.449074,
+    "amount": 251.53
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-08",
+    "resource": "electricity",
+    "quantity": 1383.58,
+    "unit": "кВт·ч",
+    "tariff": 8.245255,
+    "amount": 11407.97
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-08",
+    "resource": "water",
+    "quantity": 2.15,
+    "unit": "м³",
+    "tariff": 116.451163,
+    "amount": 250.37
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-09",
+    "resource": "electricity",
+    "quantity": 3379.21,
+    "unit": "кВт·ч",
+    "tariff": 8.21769,
+    "amount": 27769.3
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-09",
+    "resource": "water",
+    "quantity": 2.19,
+    "unit": "м³",
+    "tariff": 116.452055,
+    "amount": 255.03
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-10",
+    "resource": "electricity",
+    "quantity": 6923.73,
+    "unit": "кВт·ч",
+    "tariff": 8.205394,
+    "amount": 56811.93
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-10",
+    "resource": "water",
+    "quantity": 2.14,
+    "unit": "м³",
+    "tariff": 116.448598,
+    "amount": 249.2
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-11",
+    "resource": "electricity",
+    "quantity": 9947.54,
+    "unit": "кВт·ч",
+    "tariff": 8.269635,
+    "amount": 82262.52
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-11",
+    "resource": "water",
+    "quantity": 1.9,
+    "unit": "м³",
+    "tariff": 116.447368,
+    "amount": 221.25
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-12",
+    "resource": "electricity",
+    "quantity": 12866.64,
+    "unit": "кВт·ч",
+    "tariff": 8.322199,
+    "amount": 107078.74
+  },
+  {
+    "branchId": "678960",
+    "period": "2026-12",
+    "resource": "water",
+    "quantity": 2.06,
+    "unit": "м³",
+    "tariff": 116.451456,
+    "amount": 239.89
+  }
+]

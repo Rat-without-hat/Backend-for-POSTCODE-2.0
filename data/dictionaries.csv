@@ -1,0 +1,4 @@
+﻿dict_id,dict_code,dict_name
+DICT-01,wall_materials,Материалы стен зданий ОПС
+DICT-02,heating_systems,Типы систем отопления
+DICT-03,energy_classes,Классы энергетической эффективности (261-ФЗ)
