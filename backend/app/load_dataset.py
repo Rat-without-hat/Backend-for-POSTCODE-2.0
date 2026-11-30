@@ -24,21 +24,6 @@ TABLES = (
     "dictionaries", "dictionary_items",
 )
 
-_SYNC_BRANCHES = text("""
-    INSERT INTO workspace_branches (id, postal_index, city, address, area, hours, format, assigned, region)
-    SELECT o.ops_index, o.ops_index, o.settlement, o.address, p.total_area_m2,
-           p.work_schedule, o.locality_type,
-           EXISTS (SELECT 1 FROM analyst_2026.users u WHERE u.ops_index = o.ops_index),
-           o.region_name
-    FROM analyst_2026.ops_list o JOIN analyst_2026.ops_passports p USING (ops_index)
-    ON CONFLICT (id) DO UPDATE SET
-        postal_index = EXCLUDED.postal_index, city = EXCLUDED.city, address = EXCLUDED.address,
-        area = EXCLUDED.area, hours = EXCLUDED.hours, format = EXCLUDED.format,
-        assigned = EXCLUDED.assigned, region = EXCLUDED.region
-    WHERE workspace_branches IS DISTINCT FROM EXCLUDED
-""")
-
-
 def csv_rows(path: Path) -> list[dict[str, str]]:
     # В переданном архиве только CSV рекомендаций использует Windows-1251.
     try:
@@ -112,8 +97,8 @@ async def load_dataset(url: URL, directory: Path) -> dict[str, int]:
                     except (InvalidOperation, KeyError, ValueError) as error:
                         raise ValueError(f"{table.name}.csv: неверный формат записи {number}") from error
                 await conn.execute(table.insert(), values)
-            changes = await conn.execute(_SYNC_BRANCHES)
-            if changes.rowcount or previous_branches != branch_ids:
+            changed = await conn.scalar(text("SELECT analyst_2026.sync_catalog()"))
+            if changed or previous_branches != branch_ids:
                 await conn.execute(text(
                     "UPDATE workspace_revision SET revision = gen_random_uuid() WHERE id = 1"
                 ))

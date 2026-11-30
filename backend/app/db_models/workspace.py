@@ -7,6 +7,7 @@ from sqlalchemy import (
     BigInteger,
     CheckConstraint,
     Column,
+    ForeignKeyConstraint,
     JSON,
     Numeric,
     UniqueConstraint,
@@ -18,6 +19,15 @@ from sqlmodel import Field, SQLModel
 class WorkspaceBranch(SQLModel, table=True):
     __tablename__ = "workspace_branches"
     __table_args__ = (
+        UniqueConstraint("ops_index", name="workspace_branch_ops_index_key"),
+        ForeignKeyConstraint(
+            ["ops_index"],
+            ["ops_passports.ops_index"],
+            name="workspace_branch_passport_fk",
+        ),
+        CheckConstraint(
+            "ops_index = postal_index", name="workspace_branch_matching_index"
+        ),
         CheckConstraint(
             "postal_index ~ '^[0-9]{6}$'", name="workspace_branch_postal_index"
         ),
@@ -25,6 +35,7 @@ class WorkspaceBranch(SQLModel, table=True):
     )
 
     id: str = Field(primary_key=True, max_length=128)
+    ops_index: str | None = Field(default=None, max_length=6)
     postal_index: str = Field(max_length=6)
     city: str
     address: str

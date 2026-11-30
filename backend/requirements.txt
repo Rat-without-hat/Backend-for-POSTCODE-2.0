@@ -3,7 +3,7 @@ pydantic==2.14.4
 uvicorn==0.54.0
 
 # Database
-SQLAlchemy==2.0.58
+SQLAlchemy[asyncio]==2.0.58
 sqlmodel==0.0.22
 asyncpg==0.32.0
 alembic==1.14.0

@@ -1,11 +1,21 @@
 from decimal import Decimal
 from uuid import UUID, uuid4
 
-from sqlalchemy import column, or_, select, table, text, true, update
+from sqlalchemy import column, func, or_, select, table, text, true, update
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.ext.asyncio import AsyncConnection, AsyncEngine
 
-from .db_models.workspace import WorkspaceBranch, WorkspaceReceipt, WorkspaceRevision
+from .db_models import (
+    OpsPassport,
+    Region,
+    User,
+    UserOps,
+    UserRegion,
+    UserRole,
+    WorkspaceBranch,
+    WorkspaceReceipt,
+    WorkspaceRevision,
+)
 from .repository import RevisionConflict, UnknownBranch
 from .schemas import (
     Branch,
@@ -17,11 +27,18 @@ from .schemas import (
 )
 
 branches = WorkspaceBranch.__table__
+passports = OpsPassport.__table__
+regions = Region.__table__
+users = User.__table__
+user_ops = UserOps.__table__
+user_regions = UserRegion.__table__
 receipts = WorkspaceReceipt.__table__
 state = WorkspaceRevision.__table__
 
 catalog = table("ops_list", column("ops_index"), schema="analyst_2026")
-_active_branch = select(catalog.c.ops_index).where(catalog.c.ops_index == branches.c.id).exists()
+_active_branch = select(catalog.c.ops_index).where(
+    catalog.c.ops_index == branches.c.ops_index
+).exists()
 
 # Keep legacy branches with user receipts addressable after loading the archive.
 _visible_branch = or_(
@@ -31,16 +48,18 @@ _visible_branch = or_(
 )
 
 _history_query = text("""
-    SELECT branch_id AS "branchId", period, resource, quantity, amount, flagged
-    FROM analyst_2026.monthly_readings
-    ORDER BY branch_id, period, resource
+    SELECT b.id AS "branchId", h.period, h.resource, h.quantity, h.amount, h.flagged
+    FROM analyst_2026.monthly_readings h
+    JOIN workspace_branches b ON b.ops_index = h.branch_id
+    ORDER BY b.id, h.period, h.resource
 """)
 _recommendations_query = text("""
-    SELECT rec_id AS id, ops_index AS "branchId", category, problem_reason AS reason,
-           recommended_action AS action, annual_saving_rub AS "annualSaving",
-           implementation_cost_rub AS "implementationCost", payback_months AS "paybackMonths"
-    FROM analyst_2026.ai_recommendations
-    ORDER BY rec_id
+    SELECT r.rec_id AS id, b.id AS "branchId", r.category, r.problem_reason AS reason,
+           r.recommended_action AS action, r.annual_saving_rub AS "annualSaving",
+           r.implementation_cost_rub AS "implementationCost", r.payback_months AS "paybackMonths"
+    FROM analyst_2026.ai_recommendations r
+    JOIN workspace_branches b ON b.ops_index = r.ops_index
+    ORDER BY r.rec_id
 """)
 
 _snapshot_query = (
@@ -104,17 +123,53 @@ class PostgresWorkspaceRepository:
         query = select(
             branches.c.id,
             branches.c.postal_index.label("index"),
-            branches.c.city,
-            branches.c.address,
-            branches.c.area,
-            branches.c.hours,
+            func.coalesce(passports.c.settlement, branches.c.city).label("city"),
+            func.coalesce(passports.c.address, branches.c.address).label("address"),
+            func.coalesce(passports.c.total_area_m2, branches.c.area).label("area"),
+            func.coalesce(
+                passports.c.work_schedule["text"].astext, branches.c.hours
+            ).label("hours"),
             branches.c.format,
             branches.c.assigned,
-            branches.c.region,
+            func.coalesce(regions.c.name, branches.c.region).label("region"),
+        ).select_from(
+            branches.outerjoin(passports, branches.c.ops_index == passports.c.ops_index)
+            .outerjoin(regions, passports.c.region_id == regions.c.id)
         ).where(_visible_branch).order_by(_active_branch.desc(), branches.c.id)
         async with self._engine.connect() as connection:
             rows = (await connection.execute(query)).mappings()
             return tuple(Branch.model_validate(row) for row in rows)
+
+    async def can_create_branch(self, user_id: int, region_id: int) -> bool:
+        """Check an authenticated regional manager's right to create a branch."""
+        permission = select(user_regions.c.user_id).select_from(
+            user_regions.join(users)
+        ).where(
+            user_regions.c.user_id == user_id,
+            user_regions.c.region_id == region_id,
+            users.c.is_active,
+            users.c.role == UserRole.REGIONAL_MANAGER,
+        )
+        async with self._engine.connect() as connection:
+            return bool(await connection.scalar(select(permission.exists())))
+
+    async def can_edit_branch(self, user_id: int, branch_id: str) -> bool:
+        """Check the authenticated user's assignment to the exact workspace branch."""
+        permission = select(user_ops.c.user_id).select_from(
+            user_ops.join(users)
+            .join(branches, user_ops.c.ops_index == branches.c.ops_index)
+            .join(passports, branches.c.ops_index == passports.c.ops_index)
+        ).where(
+            user_ops.c.user_id == user_id,
+            branches.c.id == branch_id,
+            users.c.is_active,
+            users.c.role.in_(
+                (UserRole.REGIONAL_MANAGER, UserRole.OPS_MANAGER, UserRole.ADMIN)
+            ),
+            ~passports.c.is_archived,
+        )
+        async with self._engine.connect() as connection:
+            return bool(await connection.scalar(select(permission.exists())))
 
     async def dataset_history(self) -> DatasetHistory:
         async with self._engine.connect() as connection:
