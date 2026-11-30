@@ -16,7 +16,7 @@ from .db_models import (
     WorkspaceReceipt,
     WorkspaceRevision,
 )
-from .repository import RevisionConflict, UnknownBranch
+from .repository import InactiveBranch, RevisionConflict, UnknownBranch
 from .schemas import (
     Branch,
     DatasetHistory,
@@ -36,16 +36,28 @@ receipts = WorkspaceReceipt.__table__
 state = WorkspaceRevision.__table__
 
 catalog = table("ops_list", column("ops_index"), schema="analyst_2026")
-_active_branch = select(catalog.c.ops_index).where(
+_in_analyst_snapshot = select(catalog.c.ops_index).where(
     catalog.c.ops_index == branches.c.ops_index
 ).exists()
 
 # Keep old and retired branches addressable when they have receipts.
 _visible_branch = or_(
     branches.c.origin == "user",
-    _active_branch,
+    _in_analyst_snapshot,
     ~select(catalog.c.ops_index).exists(),
     select(receipts.c.id).where(receipts.c.branch_id == branches.c.id).exists(),
+)
+
+# A shared lock serializes receipt writes with updates to the passport's archive status.
+_passport_archived = (
+    select(passports.c.is_archived)
+    .where(passports.c.ops_index == branches.c.ops_index)
+    .with_for_update(read=True)
+    .scalar_subquery()
+)
+_accepts_receipts = and_(
+    or_(branches.c.origin != "analyst", _in_analyst_snapshot),
+    _passport_archived.is_not(True),
 )
 
 _history_query = text("""
@@ -146,7 +158,7 @@ class PostgresWorkspaceRepository:
         ).select_from(
             branches.outerjoin(passports, branches.c.ops_index == passports.c.ops_index)
             .outerjoin(regions, passports.c.region_id == regions.c.id)
-        ).where(_visible_branch).order_by(_active_branch.desc(), branches.c.id)
+        ).where(_visible_branch).order_by(_in_analyst_snapshot.desc(), branches.c.id)
         async with self._engine.connect() as connection:
             rows = (await connection.execute(query)).mappings()
             return tuple(Branch.model_validate(row) for row in rows)
@@ -210,11 +222,19 @@ class PostgresWorkspaceRepository:
             if current_revision != expected_revision:
                 raise RevisionConflict
 
-            branch_ids = set((await connection.scalars(
-                select(branches.c.id).where(_visible_branch)
-            )).all())
-            if any(receipt.branchId not in branch_ids for receipt in batch):
+            branch_ids = {receipt.branchId for receipt in batch}
+            # PostgreSQL text cannot represent NUL.
+            if any("\x00" in branch_id for branch_id in branch_ids):
                 raise UnknownBranch
+            eligibility = select(branches.c.id, _accepts_receipts).where(
+                branches.c.id.in_(branch_ids),
+                or_(branches.c.origin != "legacy", _visible_branch),
+            ).with_for_update(read=True, of=branches)
+            can_write = dict((await connection.execute(eligibility)).tuples().all())
+            if branch_ids - can_write.keys():
+                raise UnknownBranch
+            if not all(can_write.values()):
+                raise InactiveBranch
 
             snapshot = await _read_snapshot(connection)
             current = {receipt.key: receipt for receipt in snapshot.receipts}

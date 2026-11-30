@@ -18,6 +18,7 @@ from .schemas import (
     ValidationIssue,
 )
 from .repository import (
+    InactiveBranch,
     InMemoryWorkspaceRepository,
     RevisionConflict,
     UnknownBranch,
@@ -110,6 +111,14 @@ def create_app(
         except UnknownBranch as error:
             detail = ErrorDetail(
                 code="unknown_branch", message="В пакете есть неизвестное отделение."
+            )
+            raise HTTPException(
+                status_code=422, detail=detail.model_dump(mode="json")
+            ) from error
+        except InactiveBranch as error:
+            detail = ErrorDetail(
+                code="inactive_branch",
+                message="В пакете есть архивное ОПС или ОПС, исключённое из снимка.",
             )
             raise HTTPException(
                 status_code=422, detail=detail.model_dump(mode="json")

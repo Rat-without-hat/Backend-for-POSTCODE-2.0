@@ -47,6 +47,7 @@ class DatabaseSettingsTests(TestCase):
         self.assertEqual(result.stdout.count("CREATE TYPE resourcetype AS ENUM"), 1)
         self.assertIn("CREATE INDEX idx_ops_address_search", result.stdout)
         self.assertIn("CREATE TABLE workspace_receipts", result.stdout)
+        self.assertIn("ADD CONSTRAINT workspace_branch_passport_required", result.stdout)
 
 
 @skipUnless(
@@ -150,6 +151,56 @@ class PostgresTests(TestCase):
                     "VALUES ('ops', 'example', 'Example', 'select', false, true, 0)",
                 )
             )
+
+    def test_domain_passport_is_required_for_user_and_analyst_branches(self):
+        for origin in ("user", "analyst"):
+            with self.subTest(origin=origin), self.assertRaisesRegex(
+                IntegrityError, "workspace_branch_passport_required"
+            ):
+                asyncio.run(self.execute(self.url, """
+                    INSERT INTO workspace_branches (
+                        id, postal_index, city, address, area, hours, format, assigned, origin
+                    ) VALUES ('unlinked', '399999', 'City', 'Street', 10, '', '', false, :origin)
+                """, parameters={"origin": origin}))
+            with self.subTest(origin=origin), self.assertRaisesRegex(
+                IntegrityError, "workspace_branch_passport_required"
+            ):
+                asyncio.run(self.execute(self.url, """
+                    UPDATE workspace_branches SET origin = :origin WHERE id = 'DEMO-MSK-01'
+                """, parameters={"origin": origin}))
+
+        self.assertEqual(asyncio.run(self.execute(self.url, """
+            SELECT origin, ops_index FROM workspace_branches WHERE id = 'DEMO-MSK-01'
+        """)), [("legacy", None)])
+
+    def test_passport_migration_stops_before_changing_existing_invalid_rows(self):
+        command.downgrade(self.config, "0006")
+        asyncio.run(self.execute(self.url, """
+            INSERT INTO workspace_branches (
+                id, postal_index, city, address, area, hours, format, assigned, origin
+            ) VALUES ('manual-unlinked', '399999', 'City', 'Street', 10, '', '', false, 'user'),
+                     ('analyst-unlinked', '391111', 'City', 'Street', 10, '', '', false, 'analyst')
+        """))
+        asyncio.run(self.execute(self.url, """
+            INSERT INTO workspace_receipts (branch_id, period, resource, quantity, source)
+            VALUES ('manual-unlinked', '2026-11', 'water', 15, json_build_object('kind', 'manual'))
+        """))
+
+        with self.assertRaisesRegex(IntegrityError, "without a domain passport") as failure:
+            command.upgrade(self.config, "head")
+        self.assertIn("manual-unlinked", str(failure.exception))
+        self.assertIn("analyst-unlinked", str(failure.exception))
+        self.assertEqual(
+            asyncio.run(self.execute(self.url, "SELECT version_num FROM alembic_version")),
+            [("0006",)],
+        )
+        self.assertEqual(asyncio.run(self.execute(self.url, """
+            SELECT id, origin, ops_index FROM workspace_branches WHERE id LIKE '%-unlinked'
+            ORDER BY id
+        """)), [("analyst-unlinked", "analyst", None), ("manual-unlinked", "user", None)])
+        self.assertEqual(asyncio.run(self.execute(self.url, """
+            SELECT branch_id, quantity FROM workspace_receipts
+        """)), [("manual-unlinked", Decimal("15"))])
 
     def test_database_rejects_sources_the_api_cannot_read(self):
         def insert_source(source):

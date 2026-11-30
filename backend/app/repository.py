@@ -16,6 +16,10 @@ class UnknownBranch(Exception):
     """The batch refers to an unknown branch."""
 
 
+class InactiveBranch(Exception):
+    """The batch refers to a branch closed for receipt writes."""
+
+
 class WorkspaceRepository(Protocol):
     async def list_branches(self) -> tuple[Branch, ...]: ...
 
@@ -28,7 +32,7 @@ class WorkspaceRepository(Protocol):
     async def save_receipts(
         self, receipts: tuple[Receipt, ...], expected_revision: UUID
     ) -> ReceiptSnapshot:
-        """Check revision and branch IDs, then upsert the entire batch or change nothing."""
+        """Validate the revision and branch write eligibility before saving the entire batch."""
         ...
 
 

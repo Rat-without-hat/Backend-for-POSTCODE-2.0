@@ -229,6 +229,38 @@ class AnalystPostgresTests(TestCase):
             SELECT assigned FROM workspace_branches WHERE id = '390013'
         """)), [(True,)])
 
+    def test_archived_branches_keep_history_but_reject_receipt_batches(self):
+        asyncio.run(load_dataset(self.url, DATA))
+        with TestClient(create_app(settings=Settings())) as client:
+            history = client.get("/api/history").json()
+            initial = client.get("/api/receipts").json()
+            receipt = test_postgres.receipt(branchId="390010", quantity=20)
+            response = client.post("/api/receipts/batch", json={
+                "expectedRevision": initial["revision"], "receipts": [receipt],
+            })
+            self.assertEqual(response.status_code, 200, response.text)
+            saved = response.json()
+
+            asyncio.run(self.execute(self.url, """
+                UPDATE ops_passports SET is_archived = true
+                WHERE ops_index IN ('390010', '390015')
+            """))
+            self.assertEqual(client.get("/api/history").json(), history)
+            self.assertIn("390010", {b["id"] for b in client.get("/api/branches").json()})
+            active = test_postgres.receipt(branchId="390013")
+            for rejected in (
+                receipt | {"quantity": 21},
+                receipt | {"resource": "electricity"},
+                test_postgres.receipt(branchId="390015"),
+            ):
+                with self.subTest(receipt=rejected):
+                    response = client.post("/api/receipts/batch", json={
+                        "expectedRevision": saved["revision"], "receipts": [active, rejected],
+                    })
+                    self.assertEqual(response.status_code, 422, response.text)
+                    self.assertEqual(response.json()["detail"]["code"], "inactive_branch")
+                    self.assertEqual(client.get("/api/receipts").json(), saved)
+
     def test_import_rolls_back_if_legacy_branch_matching_is_ambiguous(self):
         asyncio.run(self.execute(self.url, """
             INSERT INTO workspace_branches
@@ -343,11 +375,18 @@ class AnalystPostgresTests(TestCase):
             current = client.get("/api/receipts").json()
             self.assertNotEqual(current["revision"], result.json()["revision"])
             self.assertEqual(current["receipts"], result.json()["receipts"])
-            removed_branch = client.post("/api/receipts/batch", json={
-                "expectedRevision": current["revision"],
-                "receipts": [test_postgres.receipt(branchId="350022")],
-            })
-            self.assertEqual(removed_branch.status_code, 422)
+            for rejected in (
+                test_postgres.receipt(branchId="350022"),
+                test_postgres.receipt(branchId="350020", quantity=1),
+                test_postgres.receipt(branchId="350020", resource="electricity"),
+            ):
+                with self.subTest(receipt=rejected):
+                    response = client.post("/api/receipts/batch", json={
+                        "expectedRevision": current["revision"], "receipts": [rejected],
+                    })
+                    self.assertEqual(response.status_code, 422, response.text)
+                    self.assertEqual(response.json()["detail"]["code"], "inactive_branch")
+                    self.assertEqual(client.get("/api/receipts").json(), current)
 
         # The upgrade must recognize retired imports even after they have left ops_list.
         command.downgrade(self.config, "0005")
@@ -355,3 +394,11 @@ class AnalystPostgresTests(TestCase):
         with TestClient(create_app(settings=Settings())) as client:
             self.assertEqual({b["id"] for b in client.get("/api/branches").json()}, visible)
             self.assertEqual(client.get("/api/receipts").json(), current)
+            asyncio.run(load_dataset(self.url, DATA))
+            restored = client.get("/api/receipts").json()
+            receipt = test_postgres.receipt(branchId="350020", quantity=1)
+            response = client.post("/api/receipts/batch", json={
+                "expectedRevision": restored["revision"], "receipts": [receipt],
+            })
+            self.assertEqual(response.status_code, 200, response.text)
+            self.assertEqual(response.json()["receipts"], [receipt])

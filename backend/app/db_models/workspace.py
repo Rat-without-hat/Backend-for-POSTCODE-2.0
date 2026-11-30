@@ -34,6 +34,10 @@ class WorkspaceBranch(SQLModel, table=True):
         CheckConstraint(
             "origin IN ('legacy', 'analyst', 'user')", name="workspace_branch_origin"
         ),
+        CheckConstraint(
+            "origin = 'legacy' OR ops_index IS NOT NULL",
+            name="workspace_branch_passport_required",
+        ),
         CheckConstraint("area > 0", name="workspace_branch_area"),
     )
 
