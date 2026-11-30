@@ -31,11 +31,17 @@ class WorkspaceBranch(SQLModel, table=True):
         CheckConstraint(
             "postal_index ~ '^[0-9]{6}$'", name="workspace_branch_postal_index"
         ),
+        CheckConstraint(
+            "origin IN ('legacy', 'analyst', 'user')", name="workspace_branch_origin"
+        ),
         CheckConstraint("area > 0", name="workspace_branch_area"),
     )
 
     id: str = Field(primary_key=True, max_length=128)
     ops_index: str | None = Field(default=None, max_length=6)
+    origin: str = Field(
+        default="user", max_length=7, sa_column_kwargs={"server_default": "user"}
+    )
     postal_index: str = Field(max_length=6)
     city: str
     address: str

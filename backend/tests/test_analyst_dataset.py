@@ -48,7 +48,7 @@ class AnalystPostgresTests(TestCase):
             branches = client.get("/api/branches").json()
             self.assertEqual(len(branches), 36)
             self.assertEqual(len({branch["region"] for branch in branches}), 6)
-            self.assertEqual([b["id"] for b in branches if b["assigned"]], ["390010"])
+            self.assertFalse(any(b["assigned"] for b in branches))
             self.assertEqual(next(b["area"] for b in branches if b["id"] == "390010"), 248.7)
             history = client.get("/api/history").json()
             rows = history["receipts"]
@@ -125,6 +125,10 @@ class AnalystPostgresTests(TestCase):
             "energy_class": "E", "closer": "broken",
             "attributes": {"building_year": 1982, "avg_indoor_temp_c": 24.9},
         })
+        self.assertEqual(asyncio.run(self.execute(self.url, """
+            SELECT id, origin FROM workspace_branches
+            WHERE id IN ('legacy-ryazan', 'DEMO-MSK-01') ORDER BY id
+        """)), [("DEMO-MSK-01", "legacy"), ("legacy-ryazan", "analyst")])
         for index, constraint in (
             ("390010", "workspace_branch_ops_index_key"),
             ("999999", "workspace_branch_passport_fk"),
@@ -156,12 +160,81 @@ class AnalystPostgresTests(TestCase):
                 saved, [test_postgres.receipt(branchId="legacy-ryazan", quantity=10)]
             )
 
+    def test_user_branch_is_visible_before_its_first_receipt_and_survives_reload(self):
+        asyncio.run(load_dataset(self.url, DATA))
+        asyncio.run(self.execute(self.url, """
+            WITH new_passport AS (
+                INSERT INTO ops_passports (
+                    ops_index, region_id, settlement, address, timezone, total_area_m2,
+                    has_night_thermostat, has_vestibule, is_archived, work_schedule
+                )
+                SELECT '399999', id, 'г. Рязань', 'Новая улица, 1', timezone, 85,
+                       false, true, false, jsonb_build_object('text', 'Пн-Пт 09:00-18:00')
+                FROM regions WHERE code = '62'
+                RETURNING ops_index
+            )
+            INSERT INTO workspace_branches (
+                id, ops_index, postal_index, city, address, area, hours, format, assigned
+            )
+            SELECT 'owned-branch', ops_index, ops_index, 'г. Рязань', 'Новая улица, 1', 85,
+                   'Пн-Пт 09:00-18:00', 'Мобильное', false
+            FROM new_passport
+        """))
+        with TestClient(create_app(settings=Settings())) as client:
+            before = client.get("/api/receipts").json()
+            self.assertEqual(before["receipts"], [])
+            branches = {row["id"]: row for row in client.get("/api/branches").json()}
+            new_branch = branches["owned-branch"]
+            self.assertEqual(new_branch["index"], "399999")
+            self.assertEqual(new_branch["format"], "Мобильное")
+
+            receipt = test_postgres.receipt(branchId="owned-branch", quantity=42)
+            response = client.post("/api/receipts/batch", json={
+                "expectedRevision": before["revision"], "receipts": [receipt],
+            })
+            self.assertEqual(response.status_code, 200, response.text)
+            self.assertEqual(response.json()["receipts"], [receipt])
+
+            asyncio.run(load_dataset(self.url, DATA))
+            branches = {row["id"]: row for row in client.get("/api/branches").json()}
+            self.assertEqual(branches["owned-branch"], new_branch)
+            self.assertEqual(client.get("/api/receipts").json(), response.json())
+
+        self.assertEqual(asyncio.run(self.execute(self.url, """
+            SELECT origin FROM workspace_branches WHERE id = 'owned-branch'
+        """)), [("user",)])
+
+    def test_reload_preserves_edited_catalog_fields(self):
+        asyncio.run(load_dataset(self.url, DATA))
+        for sql in (
+            "UPDATE regions SET name = 'Редакция названия' WHERE code = '62'",
+            "UPDATE ops_passports SET address = 'Уточнённый адрес', work_schedule = '{}' "
+            "WHERE ops_index = '390013'",
+            "UPDATE workspace_branches SET format = 'Пользовательский формат', "
+            "hours = 'График уточняется', assigned = true WHERE id = '390013'",
+        ):
+            asyncio.run(self.execute(self.url, sql))
+
+        asyncio.run(load_dataset(self.url, DATA))
+        with TestClient(create_app(settings=Settings())) as client:
+            branch = next(
+                row for row in client.get("/api/branches").json() if row["id"] == "390013"
+            )
+            self.assertEqual(branch["region"], "Редакция названия")
+            self.assertEqual(branch["address"], "Уточнённый адрес")
+            self.assertEqual(branch["format"], "Пользовательский формат")
+            self.assertEqual(branch["hours"], "График уточняется")
+            self.assertFalse(branch["assigned"])
+        self.assertEqual(asyncio.run(self.execute(self.url, """
+            SELECT assigned FROM workspace_branches WHERE id = '390013'
+        """)), [(True,)])
+
     def test_import_rolls_back_if_legacy_branch_matching_is_ambiguous(self):
         asyncio.run(self.execute(self.url, """
             INSERT INTO workspace_branches
-                (id, postal_index, city, address, area, hours, format, assigned)
-            VALUES ('old-a', '390010', 'City', 'A', 10, '', '', false),
-                   ('old-b', '390010', 'City', 'B', 10, '', '', false)
+                (id, postal_index, city, address, area, hours, format, assigned, origin)
+            VALUES ('old-a', '390010', 'City', 'A', 10, '', '', false, 'legacy'),
+                   ('old-b', '390010', 'City', 'B', 10, '', '', false, 'legacy')
         """))
 
         with self.assertRaisesRegex(DBAPIError, "Cannot link snapshot passport 390010"):
@@ -176,15 +249,16 @@ class AnalystPostgresTests(TestCase):
     def test_regional_creation_and_branch_editing_are_independent(self):
         asyncio.run(self.execute(self.url, """
             INSERT INTO workspace_branches
-                (id, postal_index, city, address, area, hours, format, assigned)
-            VALUES ('legacy-ryazan', '390010', 'City', 'Street', 10, '', '', false)
+                (id, postal_index, city, address, area, hours, format, assigned, origin)
+            VALUES ('legacy-ryazan', '390010', 'City', 'Street', 10, '', '', false, 'legacy')
         """))
         asyncio.run(load_dataset(self.url, DATA))
         asyncio.run(self.execute(self.url, """
             INSERT INTO users (id, username, password_hash, role, is_active) VALUES
                 (901, 'regional', 'unused', 'regional_manager', true),
                 (902, 'branch', 'unused', 'ops_manager', true),
-                (903, 'inactive', 'unused', 'regional_manager', false)
+                (903, 'inactive', 'unused', 'regional_manager', false),
+                (904, 'employee', 'unused', 'ops_employee', true)
         """))
         asyncio.run(self.execute(self.url, """
             INSERT INTO user_regions (user_id, region_id)
@@ -194,7 +268,7 @@ class AnalystPostgresTests(TestCase):
         """))
         asyncio.run(self.execute(self.url, """
             INSERT INTO user_ops (user_id, ops_index) VALUES
-                (901, '390010'), (902, '390013'), (903, '390010')
+                (901, '390010'), (902, '390013'), (903, '390010'), (904, '390010')
         """))
         region_ids = dict(asyncio.run(self.execute(self.url, "SELECT code, id FROM regions")))
 
@@ -213,7 +287,15 @@ class AnalystPostgresTests(TestCase):
                 self.assertTrue(await repository.can_edit_branch(902, "390013"))
                 self.assertFalse(await repository.can_edit_branch(902, "legacy-ryazan"))
                 self.assertFalse(await repository.can_edit_branch(903, "legacy-ryazan"))
+                self.assertFalse(await repository.can_edit_branch(904, "legacy-ryazan"))
                 self.assertFalse(await repository.can_edit_branch(901, "DEMO-MSK-01"))
+                for user_id, expected in (
+                    (901, {"legacy-ryazan"}), (902, {"390013"}),
+                    (903, set()), (904, {"legacy-ryazan"}),
+                ):
+                    with self.subTest(user_id=user_id):
+                        branches = await repository.list_branches(user_id=user_id)
+                        self.assertEqual({b.id for b in branches if b.assigned}, expected)
             finally:
                 await engine.dispose()
 
@@ -266,3 +348,10 @@ class AnalystPostgresTests(TestCase):
                 "receipts": [test_postgres.receipt(branchId="350022")],
             })
             self.assertEqual(removed_branch.status_code, 422)
+
+        # The upgrade must recognize retired imports even after they have left ops_list.
+        command.downgrade(self.config, "0005")
+        command.upgrade(self.config, "head")
+        with TestClient(create_app(settings=Settings())) as client:
+            self.assertEqual({b["id"] for b in client.get("/api/branches").json()}, visible)
+            self.assertEqual(client.get("/api/receipts").json(), current)

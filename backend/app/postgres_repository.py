@@ -1,7 +1,7 @@
 from decimal import Decimal
 from uuid import UUID, uuid4
 
-from sqlalchemy import column, func, or_, select, table, text, true, update
+from sqlalchemy import and_, column, func, or_, select, table, text, true, update
 from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.ext.asyncio import AsyncConnection, AsyncEngine
 
@@ -40,8 +40,9 @@ _active_branch = select(catalog.c.ops_index).where(
     catalog.c.ops_index == branches.c.ops_index
 ).exists()
 
-# Keep legacy branches with user receipts addressable after loading the archive.
+# Keep old and retired branches addressable when they have receipts.
 _visible_branch = or_(
+    branches.c.origin == "user",
     _active_branch,
     ~select(catalog.c.ops_index).exists(),
     select(receipts.c.id).where(receipts.c.branch_id == branches.c.id).exists(),
@@ -119,7 +120,17 @@ class PostgresWorkspaceRepository:
     def __init__(self, engine: AsyncEngine) -> None:
         self._engine = engine
 
-    async def list_branches(self) -> tuple[Branch, ...]:
+    async def list_branches(self, *, user_id: int | None = None) -> tuple[Branch, ...]:
+        """List the catalog and mark branches assigned to a trusted user ID, if given."""
+        if user_id is None:
+            assigned = and_(branches.c.origin == "legacy", branches.c.assigned)
+        else:
+            assigned = select(user_ops.c.user_id).select_from(user_ops.join(users)).where(
+                user_ops.c.user_id == user_id,
+                user_ops.c.ops_index == branches.c.ops_index,
+                users.c.is_active,
+            ).exists()
+
         query = select(
             branches.c.id,
             branches.c.postal_index.label("index"),
@@ -130,7 +141,7 @@ class PostgresWorkspaceRepository:
                 passports.c.work_schedule["text"].astext, branches.c.hours
             ).label("hours"),
             branches.c.format,
-            branches.c.assigned,
+            assigned.label("assigned"),
             func.coalesce(regions.c.name, branches.c.region).label("region"),
         ).select_from(
             branches.outerjoin(passports, branches.c.ops_index == passports.c.ops_index)
