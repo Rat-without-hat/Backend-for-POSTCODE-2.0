@@ -6,6 +6,4 @@ coverage/
 .venv/
 __pycache__/
 .DS_Store
-AGENTS.md
-REQUIREMENTS.md
 backend/.env

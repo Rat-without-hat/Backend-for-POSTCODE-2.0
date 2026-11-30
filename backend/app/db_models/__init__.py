@@ -44,6 +44,7 @@ from .readings import ImportBatch, Reading, ReadingCharge
 from .finance import Anomaly, Bill, Plan, VisitorTraffic
 from .maintenance import MaintenanceJob, MaintenanceSchedule
 from .users import ApiToken, ExternalId, User, UserOps, UserRegion
+from .auth import Invitation, InvitationOps, InvitationRegion, UserSession
 from .notifications import AuditLog, Notification
 from .ai import (
     AIRecommendation,
@@ -109,6 +110,11 @@ __all__ = [
     "UserOps",
     "ApiToken",
     "ExternalId",
+    # Auth
+    "Invitation",
+    "InvitationOps",
+    "InvitationRegion",
+    "UserSession",
     # Notifications
     "Notification",
     "AuditLog",
